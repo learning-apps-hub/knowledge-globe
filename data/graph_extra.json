@@ -1,0 +1,1479 @@
+{
+  "note": "Hand-written words and starting topics for the Explore preview. Each is a plain, checkable fact. Real geography only: no dummy subject data (Owner, 2026-11-13). 'Who found it?' (continents, oceans; Owner's yes 2026-11-13): the first people to reach or cross it, not a later arrival from far away, with dates hedged to what is widely agreed. A who-answer must belong to that one topic: an answer shared by several (early humans for Africa, Asia and Europe) says nothing, so the topic gets no 'Who found it?' at all (Owner, 2026-11-13).",
+  "starts": [
+    "singapore",
+    "asia",
+    "equator",
+    "north-pole",
+    "pacific-ocean",
+    "date-line",
+    "northern-hemisphere",
+    "tokyo"
+  ],
+  "points": [
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "line": "An island city and country at the southern tip of the Malay Peninsula.",
+      "visual_query": "Singapore skyline Marina Bay"
+    },
+    {
+      "id": "first-peoples-of-australia",
+      "group": "people",
+      "name": "First Peoples of Australia",
+      "line": "Aboriginal and Torres Strait Islander peoples, whose ancestors reached Australia at least 50,000 years ago."
+    },
+    {
+      "id": "norse-sailors",
+      "group": "people",
+      "name": "Norse sailors",
+      "line": "Seafarers from Scandinavia, sometimes called Vikings. About 1,000 years ago they sailed to Iceland, Greenland and North America."
+    },
+    {
+      "id": "arctic-peoples",
+      "group": "people",
+      "name": "Arctic peoples",
+      "line": "The Inuit and the peoples before them, who have lived on the coasts and sea ice of the far north for thousands of years."
+    },
+    {
+      "id": "james-cook",
+      "group": "people",
+      "name": "James Cook",
+      "line": "A British sea captain and map-maker of the 1700s who sailed the Pacific and the far south."
+    },
+    {
+      "id": "fabian-von-bellingshausen",
+      "group": "people",
+      "name": "Fabian von Bellingshausen",
+      "line": "A sea captain who led a Russian voyage round Antarctica in 1819 to 1821."
+    },
+    {
+      "id": "edward-bransfield",
+      "group": "people",
+      "name": "Edward Bransfield",
+      "line": "A British naval officer who charted part of the Antarctic Peninsula in 1820."
+    },
+    {
+      "id": "rodinia",
+      "name": "Rodinia",
+      "line": "A giant land made of almost all of the Earth's land, about 900 to 700 million years ago.",
+      "shape": "ancient",
+      "where": {
+        "ancient": "rodinia"
+      },
+      "deep": {
+        "from": 900,
+        "to": 700
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Rodinia",
+          "url": "https://en.wikipedia.org/wiki/Rodinia"
+        },
+        {
+          "title": "PALEOMAP, C. R. Scotese 2016 (CC BY 4.0)",
+          "url": "https://doi.org/10.5281/zenodo.5460860"
+        }
+      ],
+      "visual_query": "Rodinia supercontinent map",
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Rodinia_900Ma_annotated.jpg/500px-Rodinia_900Ma_annotated.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rodinia_900Ma_annotated.jpg",
+        "credit": "PebbleLetters",
+        "licence": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "laurentia",
+      "name": "Laurentia",
+      "line": "The old heart of North America, which drifted on its own for hundreds of millions of years.",
+      "shape": "ancient",
+      "where": {
+        "ancient": "laurentia"
+      },
+      "deep": {
+        "from": 700,
+        "to": 420
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Laurentia",
+          "url": "https://en.wikipedia.org/wiki/Laurentia"
+        },
+        {
+          "title": "PALEOMAP, C. R. Scotese 2016 (CC BY 4.0)",
+          "url": "https://doi.org/10.5281/zenodo.5460860"
+        }
+      ],
+      "visual_query": "Laurentia supercontinent map",
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/North_america_craton_nps.gif/500px-North_america_craton_nps.gif",
+        "page": "https://commons.wikimedia.org/wiki/File:North_america_craton_nps.gif",
+        "credit": "US National Park Service",
+        "licence": "Public domain"
+      }
+    },
+    {
+      "id": "gondwana",
+      "name": "Gondwana",
+      "line": "A huge southern land that held today's South America, Africa, Arabia, India, Australia and Antarctica.",
+      "shape": "ancient",
+      "where": {
+        "ancient": "gondwana"
+      },
+      "deep": {
+        "from": 550,
+        "to": 130
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Gondwana",
+          "url": "https://en.wikipedia.org/wiki/Gondwana"
+        },
+        {
+          "title": "PALEOMAP, C. R. Scotese 2016 (CC BY 4.0)",
+          "url": "https://doi.org/10.5281/zenodo.5460860"
+        }
+      ],
+      "visual_query": "Gondwana supercontinent map",
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Gondwana_420_Ma.png/500px-Gondwana_420_Ma.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Gondwana_420_Ma.png",
+        "credit": "Fama Clamosa",
+        "licence": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "pangaea",
+      "name": "Pangaea",
+      "line": "One giant land made of all the continents together, about 335 to 175 million years ago.",
+      "shape": "ancient",
+      "where": {
+        "ancient": "pangaea"
+      },
+      "deep": {
+        "from": 335,
+        "to": 175
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Pangaea",
+          "url": "https://en.wikipedia.org/wiki/Pangaea"
+        },
+        {
+          "title": "PALEOMAP, C. R. Scotese 2016 (CC BY 4.0)",
+          "url": "https://doi.org/10.5281/zenodo.5460860"
+        }
+      ],
+      "visual_query": "Pangaea supercontinent map",
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pangaea_continents.svg/500px-Pangaea_continents.svg.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Pangaea_continents.svg",
+        "credit": "User:Kieff",
+        "licence": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "id": "laurasia",
+      "name": "Laurasia",
+      "line": "The northern land left when Pangaea split: today's North America, Europe and most of Asia.",
+      "shape": "ancient",
+      "where": {
+        "ancient": "laurasia"
+      },
+      "deep": {
+        "from": 175,
+        "to": 55
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Laurasia",
+          "url": "https://en.wikipedia.org/wiki/Laurasia"
+        },
+        {
+          "title": "PALEOMAP, C. R. Scotese 2016 (CC BY 4.0)",
+          "url": "https://doi.org/10.5281/zenodo.5460860"
+        }
+      ],
+      "visual_query": "Laurasia supercontinent map",
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Laurasia_200Ma.jpg/500px-Laurasia_200Ma.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Laurasia_200Ma.jpg",
+        "credit": "Fama Clamosa",
+        "licence": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "panthalassa",
+      "name": "Panthalassa",
+      "line": "The one huge ocean around Pangaea. The Pacific Ocean is what is left of it.",
+      "shape": "ancient",
+      "where": {
+        "ancient": "panthalassa"
+      },
+      "deep": {
+        "from": 335,
+        "to": 150
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Panthalassa",
+          "url": "https://en.wikipedia.org/wiki/Panthalassa"
+        },
+        {
+          "title": "PALEOMAP, C. R. Scotese 2016 (CC BY 4.0)",
+          "url": "https://doi.org/10.5281/zenodo.5460860"
+        }
+      ],
+      "visual_query": "Panthalassa ocean map",
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Panthalassa_250Ma.jpg/500px-Panthalassa_250Ma.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Panthalassa_250Ma.jpg",
+        "credit": "Fama Clamosa",
+        "licence": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "tethys",
+      "name": "Tethys",
+      "line": "A warm sea between Laurasia and Gondwana. The Mediterranean Sea is a small piece of it.",
+      "shape": "ancient",
+      "where": {
+        "ancient": "tethys"
+      },
+      "deep": {
+        "from": 250,
+        "to": 35
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Tethys",
+          "url": "https://en.wikipedia.org/wiki/Tethys_Ocean"
+        },
+        {
+          "title": "PALEOMAP, C. R. Scotese 2016 (CC BY 4.0)",
+          "url": "https://doi.org/10.5281/zenodo.5460860"
+        }
+      ],
+      "visual_query": "Tethys ocean map",
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Laurasia-Gondwana.svg/500px-Laurasia-Gondwana.svg.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Laurasia-Gondwana.svg",
+        "credit": "Lennart Kudling",
+        "licence": "CC BY 3.0"
+      }
+    },
+    {
+      "id": "kind-ancient-continent",
+      "name": "Ancient continent",
+      "line": "A big piece of land that existed long ago, before the continents of today.",
+      "did_you_know": "",
+      "visual": false,
+      "preview": "B3"
+    },
+    {
+      "id": "kind-ancient-ocean",
+      "name": "Ancient ocean",
+      "line": "An ocean that existed long ago, before the oceans of today.",
+      "did_you_know": "",
+      "visual": false,
+      "preview": "B3"
+    },
+    {
+      "id": "tyrannosaurus",
+      "name": "Tyrannosaurus",
+      "line": "A big meat-eating dinosaur that walked on two legs, in North America about 69 to 66 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 46.15,
+        "lon": -104.44
+      },
+      "where": {
+        "animal": "tyrannosaurus"
+      },
+      "deep": {
+        "from": 69.4,
+        "to": 66
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Tyrannosaurus",
+          "url": "https://en.wikipedia.org/wiki/Tyrannosaurus"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Tyrannosaurus"
+        },
+        {
+          "title": "High-precision U-Pb zircon geochronology establishes a mid-Maastrichtian age for the Hall Lake tyrannosaur (2026)",
+          "url": "https://doi.org/10.1130/G55105.1"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Tyrannosaurus_rex_Reconstruction_by_Nobu_Tamura.jpg/500px-Tyrannosaurus_rex_Reconstruction_by_Nobu_Tamura.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_Reconstruction_by_Nobu_Tamura.jpg",
+        "credit": "Nobu Tamura",
+        "licence": "CC BY-SA 4.0"
+      },
+      "life": {
+        "long": [
+          12.3,
+          13
+        ],
+        "how": "range",
+        "eats": "meat",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Tyrannosaurus&oldid=1387204954",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Tyrannosaurus",
+        "pbdb_diet": "carnivore",
+        "mass": [
+          8400,
+          9220
+        ],
+        "eaten": {
+          "by": "tyrannosaurus",
+          "how": "own",
+          "source": "https://en.wikipedia.org/w/index.php?title=Tyrannosaurus&oldid=1387204954"
+        }
+      }
+    },
+    {
+      "id": "triceratops",
+      "name": "Triceratops",
+      "line": "A plant-eating dinosaur with three horns and a bony frill, in North America about 69 to 66 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 45.5,
+        "lon": -104.92
+      },
+      "where": {
+        "animal": "triceratops"
+      },
+      "deep": {
+        "from": 69,
+        "to": 66
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Triceratops",
+          "url": "https://en.wikipedia.org/wiki/Triceratops"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Triceratops"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/202007_Triceratops_horridus.svg/500px-202007_Triceratops_horridus.svg.png",
+        "page": "https://commons.wikimedia.org/wiki/File:202007_Triceratops_horridus.svg",
+        "credit": "DataBase Center for Life Science (DBCLS)",
+        "licence": "CC BY 4.0"
+      },
+      "life": {
+        "long": [
+          8,
+          9
+        ],
+        "how": "range",
+        "eats": "plants",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Triceratops&oldid=1387770872",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Triceratops",
+        "pbdb_diet": "herbivore",
+        "mass": [
+          6000,
+          10000
+        ],
+        "eaten": {
+          "by": "tyrannosaurus",
+          "how": "tooth",
+          "source": "https://en.wikipedia.org/w/index.php?title=Triceratops&oldid=1387770872"
+        }
+      }
+    },
+    {
+      "id": "stegosaurus",
+      "name": "Stegosaurus",
+      "line": "A plant-eating dinosaur with tall plates along its back and spikes on its tail, about 155 to 145 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 40.6,
+        "lon": -107.52
+      },
+      "where": {
+        "animal": "stegosaurus"
+      },
+      "deep": {
+        "from": 155,
+        "to": 145
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Stegosaurus",
+          "url": "https://en.wikipedia.org/wiki/Stegosaurus"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Stegosaurus"
+        },
+        {
+          "title": "Maidment 2024, Morrison Formation chronostratigraphy",
+          "url": "https://doi.org/10.1080/02724634.2024.2326027"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Stegosaurus_stenops_Life_Reconstruction.png/500px-Stegosaurus_stenops_Life_Reconstruction.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Stegosaurus_stenops_Life_Reconstruction.png",
+        "credit": "Fred Wierum",
+        "licence": "CC BY-SA 4.0"
+      },
+      "life": {
+        "long": [
+          6.5,
+          9
+        ],
+        "how": "range",
+        "eats": "plants",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Stegosaurus&oldid=1387548679",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Stegosaurus",
+        "pbdb_diet": "herbivore",
+        "mass": [
+          3500,
+          6900
+        ],
+        "eaten": {
+          "by": "Allosaurus",
+          "how": "spike",
+          "source": "https://en.wikipedia.org/w/index.php?title=Stegosaurus&oldid=1387548679"
+        }
+      }
+    },
+    {
+      "id": "diplodocus",
+      "name": "Diplodocus",
+      "line": "A very long plant-eating dinosaur with a long neck and a whip-like tail, in North America about 152 to 149 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 42.82,
+        "lon": -106.51
+      },
+      "where": {
+        "animal": "diplodocus"
+      },
+      "deep": {
+        "from": 152.07,
+        "to": 149.1
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Diplodocus",
+          "url": "https://en.wikipedia.org/wiki/Diplodocus"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Diplodocus"
+        },
+        {
+          "title": "Maidment 2024, Morrison Formation chronostratigraphy",
+          "url": "https://doi.org/10.1080/02724634.2024.2326027"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Diplodocus_carnegii.jpg/500px-Diplodocus_carnegii.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Diplodocus_carnegii.jpg",
+        "credit": "Fred Wierum",
+        "licence": "CC BY-SA 4.0"
+      },
+      "life": {
+        "long": [
+          24,
+          26
+        ],
+        "how": "range",
+        "eats": "plants",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Diplodocus&oldid=1382171332",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Diplodocus",
+        "pbdb_diet": "herbivore"
+      }
+    },
+    {
+      "id": "brachiosaurus",
+      "name": "Brachiosaurus",
+      "line": "A tall plant-eating dinosaur with long front legs and a long neck, in North America about 156 to 146 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 39.15,
+        "lon": -108.05
+      },
+      "where": {
+        "animal": "brachiosaurus"
+      },
+      "deep": {
+        "from": 155.6,
+        "to": 145.5
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Brachiosaurus",
+          "url": "https://en.wikipedia.org/wiki/Brachiosaurus"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Brachiosaurus"
+        },
+        {
+          "title": "Taylor 2009, A re-evaluation of Brachiosaurus altithorax",
+          "url": "https://doi.org/10.1671/039.029.0309"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Brachiosaurus_DB.jpg/500px-Brachiosaurus_DB.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_DB.jpg",
+        "credit": "Dmitry Bogdanov",
+        "licence": "Public domain"
+      },
+      "life": {
+        "long": [
+          18,
+          22
+        ],
+        "how": "range",
+        "eats": "plants",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Brachiosaurus&oldid=1376541751",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Brachiosaurus",
+        "pbdb_diet": "herbivore",
+        "mass": [
+          28300,
+          46900
+        ]
+      }
+    },
+    {
+      "id": "parasaurolophus",
+      "name": "Parasaurolophus",
+      "line": "A plant-eating duck-billed dinosaur with a long hollow crest on its head, in North America about 77 to 73 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 36.26,
+        "lon": -108.11
+      },
+      "where": {
+        "animal": "parasaurolophus"
+      },
+      "deep": {
+        "from": 76.5,
+        "to": 73
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Parasaurolophus",
+          "url": "https://en.wikipedia.org/wiki/Parasaurolophus"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Parasaurolophus"
+        },
+        {
+          "title": "Evans et al. 2009, An unusual hadrosaurid braincase ... biostratigraphy of Parasaurolophus",
+          "url": "https://doi.org/10.1139/E09-050"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Parasaurolophus_walkeri.png/500px-Parasaurolophus_walkeri.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_walkeri.png",
+        "credit": "Leandra Walters, Phil Senter, James H. Robins",
+        "licence": "CC BY 2.5"
+      },
+      "life": {
+        "long": [
+          7.5,
+          9.45
+        ],
+        "how": "range",
+        "eats": "plants",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Parasaurolophus&oldid=1365892867",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Parasaurolophus",
+        "pbdb_diet": "herbivore",
+        "mass": [
+          2600,
+          5000
+        ]
+      }
+    },
+    {
+      "id": "spinosaurus",
+      "name": "Spinosaurus",
+      "line": "A big meat-eating dinosaur with a tall sail on its back that caught fish, in North Africa about 100 to 94 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 31.37,
+        "lon": -3.85
+      },
+      "where": {
+        "animal": "spinosaurus"
+      },
+      "deep": {
+        "from": 100,
+        "to": 94
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Spinosaurus",
+          "url": "https://en.wikipedia.org/wiki/Spinosaurus"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Spinosaurus"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Spinosaurus_new_skull.jpg/500px-Spinosaurus_new_skull.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Spinosaurus_new_skull.jpg",
+        "credit": "Mike Bowler from Canada",
+        "licence": "CC BY 2.0"
+      },
+      "life": {
+        "long": [
+          14,
+          14
+        ],
+        "how": "upto",
+        "eats": "meat",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Spinosaurus&oldid=1387152219",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Spinosaurus",
+        "pbdb_diet": "carnivore",
+        "mass": [
+          7400,
+          7400
+        ]
+      }
+    },
+    {
+      "id": "argentinosaurus",
+      "name": "Argentinosaurus",
+      "line": "One of the biggest dinosaurs ever found, a long-necked plant-eater, in South America about 107 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": -38.92,
+        "lon": -69.06
+      },
+      "where": {
+        "animal": "argentinosaurus"
+      },
+      "deep": {
+        "from": 109,
+        "to": 104.6
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Argentinosaurus",
+          "url": "https://en.wikipedia.org/wiki/Argentinosaurus"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Argentinosaurus"
+        },
+        {
+          "title": "Maniel et al. 2026, Albian zircon U-Pb ages from the Candeleros and Huincul formations",
+          "url": "https://doi.org/10.1016/j.gr.2026.06.020"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Argentinosaurus_BW.jpg/500px-Argentinosaurus_BW.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_BW.jpg",
+        "credit": "Nobu Tamura (http://spinops.blogspot.com)",
+        "licence": "CC BY 3.0"
+      },
+      "life": {
+        "long": [
+          30,
+          35
+        ],
+        "how": "range",
+        "eats": "plants",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Argentinosaurus&oldid=1383583761",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Argentinosaurus",
+        "pbdb_diet": "herbivore",
+        "mass": [
+          65000,
+          80000
+        ]
+      }
+    },
+    {
+      "id": "iguanodon",
+      "name": "Iguanodon",
+      "line": "A plant-eating dinosaur with a spike on each thumb, in Europe about 126 to 122 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 50.81,
+        "lon": -0.77
+      },
+      "where": {
+        "animal": "iguanodon"
+      },
+      "deep": {
+        "from": 126,
+        "to": 122
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Iguanodon",
+          "url": "https://en.wikipedia.org/wiki/Iguanodon"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Iguanodon"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Iguanodon_new_NT.jpg/500px-Iguanodon_new_NT.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Iguanodon_new_NT.jpg",
+        "credit": "Nobu Tamura email:nobu.tamura@yahoo.com  http://spinops.blogspot.com/",
+        "licence": "CC BY-SA 4.0"
+      },
+      "life": {
+        "long": [
+          9,
+          11
+        ],
+        "how": "range",
+        "eats": "plants",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Iguanodon&oldid=1383267898",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Iguanodon",
+        "pbdb_diet": "herbivore",
+        "mass": [
+          4500,
+          4500
+        ]
+      }
+    },
+    {
+      "id": "archaeopteryx",
+      "name": "Archaeopteryx",
+      "line": "An early bird-like dinosaur with feathers, wings and teeth, in today's Germany about 151 to 149 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 48.91,
+        "lon": 11.3
+      },
+      "where": {
+        "animal": "archaeopteryx"
+      },
+      "deep": {
+        "from": 150.8,
+        "to": 148.5
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Archaeopteryx",
+          "url": "https://en.wikipedia.org/wiki/Archaeopteryx"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Archaeopteryx"
+        },
+        {
+          "title": "Schweigert 2007, Ammonite biostratigraphy of the Upper Jurassic lithographic limestones of South Germany",
+          "url": "https://doi.org/10.1127/0077-7749/2007/0245-0117"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Berlin_Archaeopteryx.jpg/500px-Berlin_Archaeopteryx.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Berlin_Archaeopteryx.jpg",
+        "credit": "Emily Willoughby (emily.a.willoughby@gmail.com)",
+        "licence": "CC BY-SA 4.0"
+      },
+      "life": {
+        "long": [
+          0.5,
+          0.5
+        ],
+        "how": "upto",
+        "eats": "fish-insects",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Archaeopteryx&oldid=1388045559",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Archaeopteryx",
+        "pbdb_diet": "piscivore, insectivore",
+        "mass": [
+          0.5,
+          1
+        ]
+      }
+    },
+    {
+      "id": "velociraptor",
+      "name": "Velociraptor",
+      "line": "A small feathered meat-eating dinosaur with a big claw on each foot, in Asia about 75 to 71 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 44.03,
+        "lon": 102.79
+      },
+      "where": {
+        "animal": "velociraptor"
+      },
+      "deep": {
+        "from": 75,
+        "to": 71
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Velociraptor",
+          "url": "https://en.wikipedia.org/wiki/Velociraptor"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Velociraptor"
+        },
+        {
+          "title": "Dashzeveg et al. 2005, Age estimate for the Upper Cretaceous Djadokhta Formation",
+          "url": "https://doi.org/10.1206/0003-0082(2005)498[0001:NSSDEA]2.0.CO;2"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Fred_Wierum_Velociraptor.png/500px-Fred_Wierum_Velociraptor.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Fred_Wierum_Velociraptor.png",
+        "credit": "Fred Wierum",
+        "licence": "CC BY-SA 4.0"
+      },
+      "life": {
+        "long": [
+          1.5,
+          2.07
+        ],
+        "how": "range",
+        "eats": "meat",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Velociraptor&oldid=1371049913",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Velociraptor",
+        "pbdb_diet": "carnivore",
+        "mass": [
+          14.1,
+          19.7
+        ]
+      }
+    },
+    {
+      "id": "psittacosaurus",
+      "name": "Psittacosaurus",
+      "line": "A small plant-eating dinosaur with a beak like a parrot's, in Asia about 125 to 105 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 39.94,
+        "lon": 108.56
+      },
+      "where": {
+        "animal": "psittacosaurus"
+      },
+      "deep": {
+        "from": 125,
+        "to": 105
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Psittacosaurus",
+          "url": "https://en.wikipedia.org/wiki/Psittacosaurus"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Psittacosaurus"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Psittacosaurus_Dinosaur_Fossil_Skeleton.jpg/500px-Psittacosaurus_Dinosaur_Fossil_Skeleton.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psittacosaurus_Dinosaur_Fossil_Skeleton.jpg",
+        "credit": "Rauantiques",
+        "licence": "CC BY-SA 4.0"
+      },
+      "life": {
+        "long": [
+          2,
+          2
+        ],
+        "how": "upto",
+        "eats": "plants",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Psittacosaurus&oldid=1386611688",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Psittacosaurus",
+        "pbdb_diet": "herbivore",
+        "mass": [
+          20,
+          20
+        ],
+        "eaten": {
+          "by": "Repenomamus",
+          "how": "belly",
+          "source": "https://en.wikipedia.org/w/index.php?title=Psittacosaurus&oldid=1386611688"
+        }
+      }
+    },
+    {
+      "id": "mamenchisaurus",
+      "name": "Mamenchisaurus",
+      "line": "A plant-eating dinosaur with one of the longest necks of any animal, in China about 161 to 114 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 29.93,
+        "lon": 105.59
+      },
+      "where": {
+        "animal": "mamenchisaurus"
+      },
+      "deep": {
+        "from": 161,
+        "to": 114.4
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Mamenchisaurus",
+          "url": "https://en.wikipedia.org/wiki/Mamenchisaurus"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Mamenchisaurus"
+        },
+        {
+          "title": "Wang et al. 2019, Surprisingly young age for the mamenchisaurid sauropods in South China",
+          "url": "https://doi.org/10.1016/j.cretres.2019.07.006"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mamenchisaurus_youngi_steveoc_86.jpg/500px-Mamenchisaurus_youngi_steveoc_86.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_youngi_steveoc_86.jpg",
+        "credit": "Steveoc 86",
+        "licence": "CC BY-SA 2.5"
+      },
+      "life": {
+        "long": [
+          15,
+          26
+        ],
+        "how": "range",
+        "eats": "plants",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Mamenchisaurus&oldid=1383103572",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Mamenchisaurus",
+        "pbdb_diet": "herbivore"
+      }
+    },
+    {
+      "id": "microraptor",
+      "name": "Microraptor",
+      "line": "A small dinosaur with feathered wings on its arms and its legs, in China about 120 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": 41.58,
+        "lon": 120.24
+      },
+      "where": {
+        "animal": "microraptor"
+      },
+      "deep": {
+        "from": 120,
+        "to": 120
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Microraptor",
+          "url": "https://en.wikipedia.org/wiki/Microraptor"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Microraptor"
+        }
+      ],
+      "preview": "B3",
+      "life": {
+        "long": [
+          0.77,
+          0.8
+        ],
+        "how": "range",
+        "eats": "meat",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Microraptor&oldid=1380973408",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Microraptor",
+        "pbdb_diet": "carnivore",
+        "mass": [
+          0.5,
+          1.88
+        ]
+      }
+    },
+    {
+      "id": "cryolophosaurus",
+      "name": "Cryolophosaurus",
+      "line": "A meat-eating dinosaur with a crest on its head, found in Antarctica, about 195 to 182 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": -84.33,
+        "lon": 166.45
+      },
+      "where": {
+        "animal": "cryolophosaurus"
+      },
+      "deep": {
+        "from": 194.6,
+        "to": 182
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Cryolophosaurus",
+          "url": "https://en.wikipedia.org/wiki/Cryolophosaurus"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Cryolophosaurus"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Cryolophosaurus_reconstruction_%28flipped%29.jpg/500px-Cryolophosaurus_reconstruction_%28flipped%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_reconstruction_(flipped).jpg",
+        "credit": "Dibrangosaurus",
+        "licence": "CC BY-SA 4.0"
+      },
+      "life": {
+        "long": [
+          6,
+          7
+        ],
+        "how": "range",
+        "eats": "meat",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Cryolophosaurus&oldid=1387151917",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Cryolophosaurus",
+        "pbdb_diet": "carnivore",
+        "mass": [
+          350,
+          465
+        ]
+      }
+    },
+    {
+      "id": "muttaburrasaurus",
+      "name": "Muttaburrasaurus",
+      "line": "A plant-eating dinosaur with a bump on its snout, in Australia about 113 to 94 million years ago.",
+      "shape": "animal",
+      "at": {
+        "lat": -21.51,
+        "lon": 144.26
+      },
+      "where": {
+        "animal": "muttaburrasaurus"
+      },
+      "deep": {
+        "from": 113.2,
+        "to": 93.9
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Muttaburrasaurus",
+          "url": "https://en.wikipedia.org/wiki/Muttaburrasaurus"
+        },
+        {
+          "title": "Paleobiology Database (CC0): fossil finds",
+          "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Muttaburrasaurus"
+        },
+        {
+          "title": "2026, Cranial anatomy ... and stratigraphic age of Muttaburrasaurus (PeerJ, open)",
+          "url": "https://doi.org/10.7717/peerj.20794"
+        }
+      ],
+      "preview": "B3",
+      "visual": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Muttaburrasaurus_NT.jpg/500px-Muttaburrasaurus_NT.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Muttaburrasaurus_NT.jpg",
+        "credit": "NobuTamura email:nobu.tamura@yahoo.com  palaeocritti",
+        "licence": "CC BY-SA 3.0"
+      },
+      "life": {
+        "long": [
+          8,
+          8
+        ],
+        "how": "about",
+        "eats": "plants",
+        "size_source": "https://en.wikipedia.org/w/index.php?title=Muttaburrasaurus&oldid=1374296792",
+        "eats_source": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Muttaburrasaurus",
+        "pbdb_diet": "herbivore",
+        "mass": [
+          2800,
+          8854
+        ]
+      }
+    },
+    {
+      "id": "kind-dinosaur",
+      "name": "Dinosaur",
+      "line": "An animal of a big group of reptiles that lived long ago; birds are the dinosaurs alive today.",
+      "did_you_know": "",
+      "visual": false,
+      "preview": "B3"
+    },
+    {
+      "id": "great-wall",
+      "group": "made",
+      "name": "Great Wall",
+      "line": "Walls built across northern China over about 2,000 years to keep out raiders from the north. The best-known parts were built in the Ming dynasty (1368 to 1644).",
+      "shape": "pin",
+      "at": {
+        "lat": 40.354,
+        "lon": 116.006
+      },
+      "where": {
+        "lat": 40.354,
+        "lon": 116.006
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Great Wall of China",
+          "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+        }
+      ]
+    },
+    {
+      "id": "pyramids-of-giza",
+      "group": "made",
+      "name": "Pyramids of Giza",
+      "line": "Three great pyramids built in Egypt about 4,500 years ago as tombs for kings. The biggest, the Great Pyramid, was the tallest building in the world for about 3,800 years.",
+      "shape": "pin",
+      "at": {
+        "lat": 29.9792,
+        "lon": 31.1342
+      },
+      "where": {
+        "lat": 29.9792,
+        "lon": 31.1342
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Giza pyramid complex",
+          "url": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
+        }
+      ]
+    },
+    {
+      "id": "eiffel-tower",
+      "group": "made",
+      "name": "Eiffel Tower",
+      "line": "An iron tower in Paris, about 330 metres tall, built by Gustave Eiffel's company for the World's Fair of 1889.",
+      "shape": "pin",
+      "at": {
+        "lat": 48.8584,
+        "lon": 2.2945
+      },
+      "where": {
+        "lat": 48.8584,
+        "lon": 2.2945
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Eiffel Tower",
+          "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+        }
+      ]
+    },
+    {
+      "id": "krakatoa-1883",
+      "group": "events",
+      "name": "Krakatoa eruption of 1883",
+      "line": "In August 1883 the volcano Krakatoa, between Java and Sumatra, blew itself apart. The bang was heard almost 5,000 km away, and the huge waves it raised killed more than 36,000 people.",
+      "shape": "pin",
+      "at": {
+        "lat": -6.102,
+        "lon": 105.423
+      },
+      "where": {
+        "lat": -6.102,
+        "lon": 105.423
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: 1883 eruption of Krakatoa",
+          "url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+        }
+      ]
+    },
+    {
+      "id": "first-moon-landing",
+      "group": "events",
+      "name": "First Moon landing",
+      "line": "On 16 July 1969 Apollo 11 lifted off from here in Florida. On 20 July Neil Armstrong and Buzz Aldrin became the first people to walk on the Moon.",
+      "shape": "pin",
+      "at": {
+        "lat": 28.6083,
+        "lon": -80.6041
+      },
+      "where": {
+        "lat": 28.6083,
+        "lon": -80.6041
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Apollo 11",
+          "url": "https://en.wikipedia.org/wiki/Apollo_11"
+        }
+      ]
+    },
+    {
+      "id": "chicxulub-impact",
+      "group": "events",
+      "name": "Chicxulub asteroid impact",
+      "line": "About 66 million years ago an asteroid about 10 km wide struck here, off today's coast of Mexico. It ended the age of the dinosaurs; only the birds' ancestors lived on.",
+      "shape": "pin",
+      "at": {
+        "lat": 21.4,
+        "lon": -89.5
+      },
+      "where": {
+        "lat": 21.4,
+        "lon": -89.5
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Chicxulub crater",
+          "url": "https://en.wikipedia.org/wiki/Chicxulub_crater"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "kind": "who",
+      "from": "oceania",
+      "to": "first-peoples-of-australia",
+      "why": "Their ancestors reached Australia at least 50,000 years ago."
+    },
+    {
+      "kind": "who",
+      "from": "antarctica",
+      "to": "fabian-von-bellingshausen",
+      "why": "His ships came within sight of Antarctica's ice on 27 January 1820, the first known sighting. No people had ever lived there."
+    },
+    {
+      "kind": "who",
+      "from": "antarctica",
+      "to": "edward-bransfield",
+      "why": "He sighted the Antarctic mainland on 30 January 1820, three days later. Which of them saw Antarctica first is still argued about."
+    },
+    {
+      "kind": "who",
+      "from": "atlantic-ocean",
+      "to": "norse-sailors",
+      "why": "The first people known to cross it, reaching North America about 1,000 years ago, nearly 500 years before Columbus."
+    },
+    {
+      "kind": "who",
+      "from": "southern-ocean",
+      "to": "james-cook",
+      "why": "In 1773 his ships were the first known to cross the Antarctic Circle."
+    },
+    {
+      "kind": "who",
+      "from": "arctic-ocean",
+      "to": "arctic-peoples",
+      "why": "They have lived on its coasts and its sea ice for thousands of years."
+    },
+    {
+      "kind": "kind",
+      "from": "rodinia",
+      "to": "kind-ancient-continent"
+    },
+    {
+      "kind": "kind",
+      "from": "laurentia",
+      "to": "kind-ancient-continent"
+    },
+    {
+      "kind": "kind",
+      "from": "gondwana",
+      "to": "kind-ancient-continent"
+    },
+    {
+      "kind": "kind",
+      "from": "pangaea",
+      "to": "kind-ancient-continent"
+    },
+    {
+      "kind": "kind",
+      "from": "laurasia",
+      "to": "kind-ancient-continent"
+    },
+    {
+      "kind": "kind",
+      "from": "panthalassa",
+      "to": "kind-ancient-ocean"
+    },
+    {
+      "kind": "kind",
+      "from": "tethys",
+      "to": "kind-ancient-ocean"
+    },
+    {
+      "kind": "inside",
+      "from": "pangaea",
+      "to": "laurasia",
+      "why": "Laurasia's lands, today's North America, Europe and most of Asia, were the north of Pangaea."
+    },
+    {
+      "kind": "inside",
+      "from": "pangaea",
+      "to": "gondwana",
+      "why": "Gondwana's lands were the south of Pangaea; Gondwana stood before Pangaea and after it split."
+    },
+    {
+      "kind": "inside",
+      "from": "rodinia",
+      "to": "laurentia",
+      "why": "Laurentia was the middle of Rodinia."
+    },
+    {
+      "kind": "time",
+      "from": "panthalassa",
+      "to": "pacific-ocean",
+      "why": "As Pangaea broke up, Panthalassa became the Pacific Ocean."
+    },
+    {
+      "kind": "kind",
+      "from": "tyrannosaurus",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "triceratops",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "stegosaurus",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "diplodocus",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "brachiosaurus",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "parasaurolophus",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "spinosaurus",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "argentinosaurus",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "iguanodon",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "archaeopteryx",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "velociraptor",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "psittacosaurus",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "mamenchisaurus",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "microraptor",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "cryolophosaurus",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "kind",
+      "from": "muttaburrasaurus",
+      "to": "kind-dinosaur"
+    },
+    {
+      "kind": "place",
+      "from": "great-wall",
+      "to": "people-s-republic-of-china",
+      "why": "It runs across northern China."
+    },
+    {
+      "kind": "place",
+      "from": "pyramids-of-giza",
+      "to": "egypt",
+      "why": "They stand at Giza, by Cairo, in Egypt."
+    },
+    {
+      "kind": "place",
+      "from": "pyramids-of-giza",
+      "to": "cairo",
+      "why": "Giza is part of greater Cairo."
+    },
+    {
+      "kind": "place",
+      "from": "eiffel-tower",
+      "to": "paris",
+      "why": "It stands in Paris, by the river Seine."
+    },
+    {
+      "kind": "place",
+      "from": "eiffel-tower",
+      "to": "france",
+      "why": "It is in Paris, the capital of France."
+    },
+    {
+      "kind": "place",
+      "from": "krakatoa-1883",
+      "to": "indonesia",
+      "why": "Krakatoa lies in the strait between Java and Sumatra, in Indonesia."
+    },
+    {
+      "kind": "place",
+      "from": "first-moon-landing",
+      "to": "united-states-of-america",
+      "why": "Apollo 11 lifted off from the Kennedy Space Center in Florida."
+    },
+    {
+      "kind": "place",
+      "from": "chicxulub-impact",
+      "to": "mexico",
+      "why": "Its crater lies buried under the Yucatán coast of Mexico."
+    }
+  ]
+}

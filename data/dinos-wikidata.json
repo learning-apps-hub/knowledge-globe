@@ -1,0 +1,178 @@
+{
+ "tyrannosaurus": {
+  "qid": "Q14332",
+  "zh": "暴龙属",
+  "pl": "tyranozaur",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Tyrannosaurus_rex_Reconstruction_by_Nobu_Tamura.jpg/500px-Tyrannosaurus_rex_Reconstruction_by_Nobu_Tamura.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_Reconstruction_by_Nobu_Tamura.jpg",
+   "credit": "Nobu Tamura",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ "triceratops": {
+  "qid": "Q14384",
+  "zh": "三角龙属",
+  "pl": "Triceratops",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/202007_Triceratops_horridus.svg/500px-202007_Triceratops_horridus.svg.png",
+   "page": "https://commons.wikimedia.org/wiki/File:202007_Triceratops_horridus.svg",
+   "credit": "DataBase Center for Life Science (DBCLS)",
+   "licence": "CC BY 4.0"
+  }
+ },
+ "stegosaurus": {
+  "qid": "Q14388",
+  "zh": "剑龙属",
+  "pl": "Stegozaur",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Stegosaurus_stenops_Life_Reconstruction.png/500px-Stegosaurus_stenops_Life_Reconstruction.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Stegosaurus_stenops_Life_Reconstruction.png",
+   "credit": "Fred Wierum",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ "diplodocus": {
+  "qid": "Q14330",
+  "zh": "梁龍",
+  "pl": "Diplodok",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Diplodocus_carnegii.jpg/500px-Diplodocus_carnegii.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diplodocus_carnegii.jpg",
+   "credit": "Fred Wierum",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ "brachiosaurus": {
+  "qid": "Q14397",
+  "zh": "腕龙属",
+  "pl": "Brachiozaur",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Brachiosaurus_DB.jpg/500px-Brachiosaurus_DB.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_DB.jpg",
+   "credit": "Dmitry Bogdanov",
+   "licence": "Public domain"
+  }
+ },
+ "parasaurolophus": {
+  "qid": "Q203583",
+  "zh": "副栉龙属",
+  "pl": "Parazaurolof",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Parasaurolophus_walkeri.png/500px-Parasaurolophus_walkeri.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_walkeri.png",
+   "credit": "Leandra Walters, Phil Senter, James H. Robins",
+   "licence": "CC BY 2.5"
+  }
+ },
+ "spinosaurus": {
+  "qid": "Q130966",
+  "zh": "棘龙属",
+  "pl": "Spinozaur",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Spinosaurus_new_skull.jpg/500px-Spinosaurus_new_skull.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spinosaurus_new_skull.jpg",
+   "credit": "Mike Bowler from Canada",
+   "licence": "CC BY 2.0"
+  }
+ },
+ "argentinosaurus": {
+  "qid": "Q130859",
+  "zh": "阿根廷龙属",
+  "pl": "Argentynozaur",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Argentinosaurus_BW.jpg/500px-Argentinosaurus_BW.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_BW.jpg",
+   "credit": "Nobu Tamura (http://spinops.blogspot.com)",
+   "licence": "CC BY 3.0"
+  }
+ },
+ "iguanodon": {
+  "qid": "Q130980",
+  "zh": "禽龙属",
+  "pl": "Iguanodon",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Iguanodon_new_NT.jpg/500px-Iguanodon_new_NT.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iguanodon_new_NT.jpg",
+   "credit": "Nobu Tamura email:nobu.tamura@yahoo.com  http://spinops.blogspot.com/",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ "archaeopteryx": {
+  "qid": "Q100196",
+  "zh": "始祖鸟",
+  "pl": "Archaeopteryx",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Berlin_Archaeopteryx.jpg/500px-Berlin_Archaeopteryx.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Berlin_Archaeopteryx.jpg",
+   "credit": "Emily Willoughby (emily.a.willoughby@gmail.com)",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ "velociraptor": {
+  "qid": "Q14403",
+  "zh": "伶盗龙属",
+  "pl": "welociraptor",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Fred_Wierum_Velociraptor.png/500px-Fred_Wierum_Velociraptor.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Fred_Wierum_Velociraptor.png",
+   "credit": "Fred Wierum",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ "psittacosaurus": {
+  "qid": "Q132672",
+  "zh": "鹦鹉嘴龙属",
+  "pl": "Psitakozaur",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Psittacosaurus_Dinosaur_Fossil_Skeleton.jpg/500px-Psittacosaurus_Dinosaur_Fossil_Skeleton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Psittacosaurus_Dinosaur_Fossil_Skeleton.jpg",
+   "credit": "Rauantiques",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ "mamenchisaurus": {
+  "qid": "Q131038",
+  "zh": "马门溪龙属",
+  "pl": "Mamenchizaur",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mamenchisaurus_youngi_steveoc_86.jpg/500px-Mamenchisaurus_youngi_steveoc_86.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_youngi_steveoc_86.jpg",
+   "credit": "Steveoc 86",
+   "licence": "CC BY-SA 2.5"
+  }
+ },
+ "microraptor": {
+  "qid": "Q310537",
+  "zh": "小盗龙属",
+  "pl": "Mikroraptor",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/MicroraptorGui-PaleozoologicalMuseumOfChina-May23-08.jpg/500px-MicroraptorGui-PaleozoologicalMuseumOfChina-May23-08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MicroraptorGui-PaleozoologicalMuseumOfChina-May23-08.jpg",
+   "credit": "User:Captmondo",
+   "licence": "Copyrighted free use"
+  }
+ },
+ "cryolophosaurus": {
+  "qid": "Q131166",
+  "zh": "冰脊龙属",
+  "pl": "Cryolophosaurus ellioti",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Cryolophosaurus_reconstruction_%28flipped%29.jpg/500px-Cryolophosaurus_reconstruction_%28flipped%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_reconstruction_(flipped).jpg",
+   "credit": "Dibrangosaurus",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ "muttaburrasaurus": {
+  "qid": "Q131170",
+  "zh": "木他龙属",
+  "pl": "Mutaburazaur",
+  "visual": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Muttaburrasaurus_NT.jpg/500px-Muttaburrasaurus_NT.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Muttaburrasaurus_NT.jpg",
+   "credit": "NobuTamura email:nobu.tamura@yahoo.com  palaeocritti",
+   "licence": "CC BY-SA 3.0"
+  }
+ }
+}

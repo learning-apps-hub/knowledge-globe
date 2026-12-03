@@ -1,0 +1,3655 @@
+{
+ "_source": "IANA tz database zone.tab (system copy) + Natural Earth admin-0 ISO codes",
+ "areas": {
+  "afghanistan": {
+   "zone": "Asia/Kabul",
+   "zones": [
+    [
+     "Asia/Kabul",
+     34.517,
+     69.2
+    ]
+   ]
+  },
+  "akrotiri-sovereign-base-area": {
+   "zone": "Asia/Nicosia",
+   "zones": [
+    [
+     "Asia/Nicosia",
+     35.167,
+     33.367
+    ]
+   ]
+  },
+  "aland": {
+   "zone": "Europe/Mariehamn",
+   "zones": [
+    [
+     "Europe/Mariehamn",
+     60.1,
+     19.95
+    ]
+   ]
+  },
+  "albania": {
+   "zone": "Europe/Tirane",
+   "zones": [
+    [
+     "Europe/Tirane",
+     41.333,
+     19.833
+    ]
+   ]
+  },
+  "algeria": {
+   "zone": "Africa/Algiers",
+   "zones": [
+    [
+     "Africa/Algiers",
+     36.783,
+     3.05
+    ]
+   ]
+  },
+  "american-samoa": {
+   "zone": "Pacific/Pago_Pago",
+   "zones": [
+    [
+     "Pacific/Pago_Pago",
+     -14.267,
+     -170.7
+    ]
+   ]
+  },
+  "andorra": {
+   "zone": "Europe/Andorra",
+   "zones": [
+    [
+     "Europe/Andorra",
+     42.5,
+     1.517
+    ]
+   ]
+  },
+  "angola": {
+   "zone": "Africa/Luanda",
+   "zones": [
+    [
+     "Africa/Luanda",
+     -8.8,
+     13.233
+    ]
+   ]
+  },
+  "anguilla": {
+   "zone": "America/Anguilla",
+   "zones": [
+    [
+     "America/Anguilla",
+     18.2,
+     -63.067
+    ]
+   ]
+  },
+  "antigua-and-barbuda": {
+   "zone": "America/Antigua",
+   "zones": [
+    [
+     "America/Antigua",
+     17.05,
+     -61.8
+    ]
+   ]
+  },
+  "argentina": {
+   "zone": "America/Argentina/Buenos_Aires",
+   "zones": [
+    [
+     "America/Argentina/Buenos_Aires",
+     -34.6,
+     -58.45
+    ],
+    [
+     "America/Argentina/Cordoba",
+     -31.4,
+     -64.183
+    ],
+    [
+     "America/Argentina/Salta",
+     -24.783,
+     -65.417
+    ],
+    [
+     "America/Argentina/Jujuy",
+     -24.183,
+     -65.3
+    ],
+    [
+     "America/Argentina/Tucuman",
+     -26.817,
+     -65.217
+    ],
+    [
+     "America/Argentina/Catamarca",
+     -28.467,
+     -65.783
+    ],
+    [
+     "America/Argentina/La_Rioja",
+     -29.433,
+     -66.85
+    ],
+    [
+     "America/Argentina/San_Juan",
+     -31.533,
+     -68.517
+    ],
+    [
+     "America/Argentina/Mendoza",
+     -32.883,
+     -68.817
+    ],
+    [
+     "America/Argentina/San_Luis",
+     -33.317,
+     -66.35
+    ],
+    [
+     "America/Argentina/Rio_Gallegos",
+     -51.633,
+     -69.217
+    ],
+    [
+     "America/Argentina/Ushuaia",
+     -54.8,
+     -68.3
+    ]
+   ]
+  },
+  "armenia": {
+   "zone": "Asia/Yerevan",
+   "zones": [
+    [
+     "Asia/Yerevan",
+     40.183,
+     44.5
+    ]
+   ]
+  },
+  "aruba": {
+   "zone": "America/Aruba",
+   "zones": [
+    [
+     "America/Aruba",
+     12.5,
+     -69.967
+    ]
+   ]
+  },
+  "ashmore-and-cartier-islands": {
+   "zone": "Australia/Lord_Howe",
+   "zones": [
+    [
+     "Australia/Lord_Howe",
+     -31.55,
+     159.083
+    ],
+    [
+     "Antarctica/Macquarie",
+     -54.5,
+     158.95
+    ],
+    [
+     "Australia/Hobart",
+     -42.883,
+     147.317
+    ],
+    [
+     "Australia/Melbourne",
+     -37.817,
+     144.967
+    ],
+    [
+     "Australia/Sydney",
+     -33.867,
+     151.217
+    ],
+    [
+     "Australia/Broken_Hill",
+     -31.95,
+     141.45
+    ],
+    [
+     "Australia/Brisbane",
+     -27.467,
+     153.033
+    ],
+    [
+     "Australia/Lindeman",
+     -20.267,
+     149.0
+    ],
+    [
+     "Australia/Adelaide",
+     -34.917,
+     138.583
+    ],
+    [
+     "Australia/Darwin",
+     -12.467,
+     130.833
+    ],
+    [
+     "Australia/Perth",
+     -31.95,
+     115.85
+    ],
+    [
+     "Australia/Eucla",
+     -31.717,
+     128.867
+    ]
+   ]
+  },
+  "australia": {
+   "zone": "Australia/Sydney",
+   "zones": [
+    [
+     "Australia/Lord_Howe",
+     -31.55,
+     159.083
+    ],
+    [
+     "Antarctica/Macquarie",
+     -54.5,
+     158.95
+    ],
+    [
+     "Australia/Hobart",
+     -42.883,
+     147.317
+    ],
+    [
+     "Australia/Melbourne",
+     -37.817,
+     144.967
+    ],
+    [
+     "Australia/Sydney",
+     -33.867,
+     151.217
+    ],
+    [
+     "Australia/Broken_Hill",
+     -31.95,
+     141.45
+    ],
+    [
+     "Australia/Brisbane",
+     -27.467,
+     153.033
+    ],
+    [
+     "Australia/Lindeman",
+     -20.267,
+     149.0
+    ],
+    [
+     "Australia/Adelaide",
+     -34.917,
+     138.583
+    ],
+    [
+     "Australia/Darwin",
+     -12.467,
+     130.833
+    ],
+    [
+     "Australia/Perth",
+     -31.95,
+     115.85
+    ],
+    [
+     "Australia/Eucla",
+     -31.717,
+     128.867
+    ]
+   ]
+  },
+  "australian-indian-ocean-territories": {
+   "zone": "Australia/Lord_Howe",
+   "zones": [
+    [
+     "Australia/Lord_Howe",
+     -31.55,
+     159.083
+    ],
+    [
+     "Antarctica/Macquarie",
+     -54.5,
+     158.95
+    ],
+    [
+     "Australia/Hobart",
+     -42.883,
+     147.317
+    ],
+    [
+     "Australia/Melbourne",
+     -37.817,
+     144.967
+    ],
+    [
+     "Australia/Sydney",
+     -33.867,
+     151.217
+    ],
+    [
+     "Australia/Broken_Hill",
+     -31.95,
+     141.45
+    ],
+    [
+     "Australia/Brisbane",
+     -27.467,
+     153.033
+    ],
+    [
+     "Australia/Lindeman",
+     -20.267,
+     149.0
+    ],
+    [
+     "Australia/Adelaide",
+     -34.917,
+     138.583
+    ],
+    [
+     "Australia/Darwin",
+     -12.467,
+     130.833
+    ],
+    [
+     "Australia/Perth",
+     -31.95,
+     115.85
+    ],
+    [
+     "Australia/Eucla",
+     -31.717,
+     128.867
+    ]
+   ]
+  },
+  "austria": {
+   "zone": "Europe/Vienna",
+   "zones": [
+    [
+     "Europe/Vienna",
+     48.217,
+     16.333
+    ]
+   ]
+  },
+  "azerbaijan": {
+   "zone": "Asia/Baku",
+   "zones": [
+    [
+     "Asia/Baku",
+     40.383,
+     49.85
+    ]
+   ]
+  },
+  "bahrain": {
+   "zone": "Asia/Bahrain",
+   "zones": [
+    [
+     "Asia/Bahrain",
+     26.383,
+     50.583
+    ]
+   ]
+  },
+  "baikonur": {
+   "zone": "Asia/Almaty",
+   "zones": [
+    [
+     "Asia/Almaty",
+     43.25,
+     76.95
+    ],
+    [
+     "Asia/Qyzylorda",
+     44.8,
+     65.467
+    ],
+    [
+     "Asia/Qostanay",
+     53.2,
+     63.617
+    ],
+    [
+     "Asia/Aqtobe",
+     50.283,
+     57.167
+    ],
+    [
+     "Asia/Aqtau",
+     44.517,
+     50.267
+    ],
+    [
+     "Asia/Atyrau",
+     47.117,
+     51.933
+    ],
+    [
+     "Asia/Oral",
+     51.217,
+     51.35
+    ]
+   ]
+  },
+  "bajo-nuevo-bank": {
+   "zone": "America/Jamaica",
+   "zones": [
+    [
+     "America/Jamaica",
+     17.968,
+     -76.793
+    ]
+   ]
+  },
+  "bangladesh": {
+   "zone": "Asia/Dhaka",
+   "zones": [
+    [
+     "Asia/Dhaka",
+     23.717,
+     90.417
+    ]
+   ]
+  },
+  "barbados": {
+   "zone": "America/Barbados",
+   "zones": [
+    [
+     "America/Barbados",
+     13.1,
+     -59.617
+    ]
+   ]
+  },
+  "belarus": {
+   "zone": "Europe/Minsk",
+   "zones": [
+    [
+     "Europe/Minsk",
+     53.9,
+     27.567
+    ]
+   ]
+  },
+  "belgium": {
+   "zone": "Europe/Brussels",
+   "zones": [
+    [
+     "Europe/Brussels",
+     50.833,
+     4.333
+    ]
+   ]
+  },
+  "belize": {
+   "zone": "America/Belize",
+   "zones": [
+    [
+     "America/Belize",
+     17.5,
+     -88.2
+    ]
+   ]
+  },
+  "benin": {
+   "zone": "Africa/Porto-Novo",
+   "zones": [
+    [
+     "Africa/Porto-Novo",
+     6.483,
+     2.617
+    ]
+   ]
+  },
+  "bermuda": {
+   "zone": "Atlantic/Bermuda",
+   "zones": [
+    [
+     "Atlantic/Bermuda",
+     32.283,
+     -64.767
+    ]
+   ]
+  },
+  "bhutan": {
+   "zone": "Asia/Thimphu",
+   "zones": [
+    [
+     "Asia/Thimphu",
+     27.467,
+     89.65
+    ]
+   ]
+  },
+  "bir-tawil": {
+   "zone": "Africa/Khartoum",
+   "zones": [
+    [
+     "Africa/Khartoum",
+     15.6,
+     32.533
+    ]
+   ]
+  },
+  "bolivia": {
+   "zone": "America/La_Paz",
+   "zones": [
+    [
+     "America/La_Paz",
+     -16.5,
+     -68.15
+    ]
+   ]
+  },
+  "bosnia-and-herzegovina": {
+   "zone": "Europe/Sarajevo",
+   "zones": [
+    [
+     "Europe/Sarajevo",
+     43.867,
+     18.417
+    ]
+   ]
+  },
+  "botswana": {
+   "zone": "Africa/Gaborone",
+   "zones": [
+    [
+     "Africa/Gaborone",
+     -24.65,
+     25.917
+    ]
+   ]
+  },
+  "brazil": {
+   "zone": "America/Sao_Paulo",
+   "zones": [
+    [
+     "America/Noronha",
+     -3.85,
+     -32.417
+    ],
+    [
+     "America/Belem",
+     -1.45,
+     -48.483
+    ],
+    [
+     "America/Fortaleza",
+     -3.717,
+     -38.5
+    ],
+    [
+     "America/Recife",
+     -8.05,
+     -34.9
+    ],
+    [
+     "America/Araguaina",
+     -7.2,
+     -48.2
+    ],
+    [
+     "America/Maceio",
+     -9.667,
+     -35.717
+    ],
+    [
+     "America/Bahia",
+     -12.983,
+     -38.517
+    ],
+    [
+     "America/Sao_Paulo",
+     -23.533,
+     -46.617
+    ],
+    [
+     "America/Campo_Grande",
+     -20.45,
+     -54.617
+    ],
+    [
+     "America/Cuiaba",
+     -15.583,
+     -56.083
+    ],
+    [
+     "America/Santarem",
+     -2.433,
+     -54.867
+    ],
+    [
+     "America/Porto_Velho",
+     -8.767,
+     -63.9
+    ],
+    [
+     "America/Boa_Vista",
+     2.817,
+     -60.667
+    ],
+    [
+     "America/Manaus",
+     -3.133,
+     -60.017
+    ],
+    [
+     "America/Eirunepe",
+     -6.667,
+     -69.867
+    ],
+    [
+     "America/Rio_Branco",
+     -9.967,
+     -67.8
+    ]
+   ]
+  },
+  "brazilian-island": {
+   "zone": "America/Noronha",
+   "zones": [
+    [
+     "America/Noronha",
+     -3.85,
+     -32.417
+    ],
+    [
+     "America/Belem",
+     -1.45,
+     -48.483
+    ],
+    [
+     "America/Fortaleza",
+     -3.717,
+     -38.5
+    ],
+    [
+     "America/Recife",
+     -8.05,
+     -34.9
+    ],
+    [
+     "America/Araguaina",
+     -7.2,
+     -48.2
+    ],
+    [
+     "America/Maceio",
+     -9.667,
+     -35.717
+    ],
+    [
+     "America/Bahia",
+     -12.983,
+     -38.517
+    ],
+    [
+     "America/Sao_Paulo",
+     -23.533,
+     -46.617
+    ],
+    [
+     "America/Campo_Grande",
+     -20.45,
+     -54.617
+    ],
+    [
+     "America/Cuiaba",
+     -15.583,
+     -56.083
+    ],
+    [
+     "America/Santarem",
+     -2.433,
+     -54.867
+    ],
+    [
+     "America/Porto_Velho",
+     -8.767,
+     -63.9
+    ],
+    [
+     "America/Boa_Vista",
+     2.817,
+     -60.667
+    ],
+    [
+     "America/Manaus",
+     -3.133,
+     -60.017
+    ],
+    [
+     "America/Eirunepe",
+     -6.667,
+     -69.867
+    ],
+    [
+     "America/Rio_Branco",
+     -9.967,
+     -67.8
+    ]
+   ]
+  },
+  "british-indian-ocean-territory": {
+   "zone": "Indian/Chagos",
+   "zones": [
+    [
+     "Indian/Chagos",
+     -7.333,
+     72.417
+    ]
+   ]
+  },
+  "british-virgin-islands": {
+   "zone": "America/Tortola",
+   "zones": [
+    [
+     "America/Tortola",
+     18.45,
+     -64.617
+    ]
+   ]
+  },
+  "brunei": {
+   "zone": "Asia/Brunei",
+   "zones": [
+    [
+     "Asia/Brunei",
+     4.933,
+     114.917
+    ]
+   ]
+  },
+  "bulgaria": {
+   "zone": "Europe/Sofia",
+   "zones": [
+    [
+     "Europe/Sofia",
+     42.683,
+     23.317
+    ]
+   ]
+  },
+  "burkina-faso": {
+   "zone": "Africa/Ouagadougou",
+   "zones": [
+    [
+     "Africa/Ouagadougou",
+     12.367,
+     -1.517
+    ]
+   ]
+  },
+  "burundi": {
+   "zone": "Africa/Bujumbura",
+   "zones": [
+    [
+     "Africa/Bujumbura",
+     -3.383,
+     29.367
+    ]
+   ]
+  },
+  "cambodia": {
+   "zone": "Asia/Phnom_Penh",
+   "zones": [
+    [
+     "Asia/Phnom_Penh",
+     11.55,
+     104.917
+    ]
+   ]
+  },
+  "cameroon": {
+   "zone": "Africa/Douala",
+   "zones": [
+    [
+     "Africa/Douala",
+     4.05,
+     9.7
+    ]
+   ]
+  },
+  "canada": {
+   "zone": "America/Toronto",
+   "zones": [
+    [
+     "America/St_Johns",
+     47.567,
+     -52.717
+    ],
+    [
+     "America/Halifax",
+     44.65,
+     -63.6
+    ],
+    [
+     "America/Glace_Bay",
+     46.2,
+     -59.95
+    ],
+    [
+     "America/Moncton",
+     46.1,
+     -64.783
+    ],
+    [
+     "America/Goose_Bay",
+     53.333,
+     -60.417
+    ],
+    [
+     "America/Blanc-Sablon",
+     51.417,
+     -57.117
+    ],
+    [
+     "America/Toronto",
+     43.65,
+     -79.383
+    ],
+    [
+     "America/Iqaluit",
+     63.733,
+     -68.467
+    ],
+    [
+     "America/Atikokan",
+     48.759,
+     -91.622
+    ],
+    [
+     "America/Winnipeg",
+     49.883,
+     -97.15
+    ],
+    [
+     "America/Resolute",
+     74.696,
+     -94.829
+    ],
+    [
+     "America/Rankin_Inlet",
+     62.817,
+     -92.083
+    ],
+    [
+     "America/Regina",
+     50.4,
+     -104.65
+    ],
+    [
+     "America/Swift_Current",
+     50.283,
+     -107.833
+    ],
+    [
+     "America/Edmonton",
+     53.55,
+     -113.467
+    ],
+    [
+     "America/Cambridge_Bay",
+     69.114,
+     -105.053
+    ],
+    [
+     "America/Inuvik",
+     68.35,
+     -133.717
+    ],
+    [
+     "America/Vancouver",
+     49.267,
+     -123.117
+    ],
+    [
+     "America/Creston",
+     49.1,
+     -116.517
+    ],
+    [
+     "America/Dawson_Creek",
+     55.767,
+     -120.233
+    ],
+    [
+     "America/Fort_Nelson",
+     58.8,
+     -122.7
+    ],
+    [
+     "America/Whitehorse",
+     60.717,
+     -135.05
+    ],
+    [
+     "America/Dawson",
+     64.067,
+     -139.417
+    ]
+   ]
+  },
+  "cape-verde": {
+   "zone": "Atlantic/Cape_Verde",
+   "zones": [
+    [
+     "Atlantic/Cape_Verde",
+     14.917,
+     -23.517
+    ]
+   ]
+  },
+  "cayman-islands": {
+   "zone": "America/Cayman",
+   "zones": [
+    [
+     "America/Cayman",
+     19.3,
+     -81.383
+    ]
+   ]
+  },
+  "central-african-republic": {
+   "zone": "Africa/Bangui",
+   "zones": [
+    [
+     "Africa/Bangui",
+     4.367,
+     18.583
+    ]
+   ]
+  },
+  "chad": {
+   "zone": "Africa/Ndjamena",
+   "zones": [
+    [
+     "Africa/Ndjamena",
+     12.117,
+     15.05
+    ]
+   ]
+  },
+  "chile": {
+   "zone": "America/Santiago",
+   "zones": [
+    [
+     "America/Santiago",
+     -33.45,
+     -70.667
+    ],
+    [
+     "America/Coyhaique",
+     -45.567,
+     -72.067
+    ],
+    [
+     "America/Punta_Arenas",
+     -53.15,
+     -70.917
+    ],
+    [
+     "Pacific/Easter",
+     -27.15,
+     -109.433
+    ]
+   ]
+  },
+  "clipperton-island": {
+   "zone": "Europe/Paris",
+   "zones": [
+    [
+     "Europe/Paris",
+     48.867,
+     2.333
+    ]
+   ]
+  },
+  "colombia": {
+   "zone": "America/Bogota",
+   "zones": [
+    [
+     "America/Bogota",
+     4.6,
+     -74.083
+    ]
+   ]
+  },
+  "comoros": {
+   "zone": "Indian/Comoro",
+   "zones": [
+    [
+     "Indian/Comoro",
+     -11.683,
+     43.267
+    ]
+   ]
+  },
+  "cook-islands": {
+   "zone": "Pacific/Rarotonga",
+   "zones": [
+    [
+     "Pacific/Rarotonga",
+     -21.233,
+     -159.767
+    ]
+   ]
+  },
+  "coral-sea-islands": {
+   "zone": "Australia/Lord_Howe",
+   "zones": [
+    [
+     "Australia/Lord_Howe",
+     -31.55,
+     159.083
+    ],
+    [
+     "Antarctica/Macquarie",
+     -54.5,
+     158.95
+    ],
+    [
+     "Australia/Hobart",
+     -42.883,
+     147.317
+    ],
+    [
+     "Australia/Melbourne",
+     -37.817,
+     144.967
+    ],
+    [
+     "Australia/Sydney",
+     -33.867,
+     151.217
+    ],
+    [
+     "Australia/Broken_Hill",
+     -31.95,
+     141.45
+    ],
+    [
+     "Australia/Brisbane",
+     -27.467,
+     153.033
+    ],
+    [
+     "Australia/Lindeman",
+     -20.267,
+     149.0
+    ],
+    [
+     "Australia/Adelaide",
+     -34.917,
+     138.583
+    ],
+    [
+     "Australia/Darwin",
+     -12.467,
+     130.833
+    ],
+    [
+     "Australia/Perth",
+     -31.95,
+     115.85
+    ],
+    [
+     "Australia/Eucla",
+     -31.717,
+     128.867
+    ]
+   ]
+  },
+  "costa-rica": {
+   "zone": "America/Costa_Rica",
+   "zones": [
+    [
+     "America/Costa_Rica",
+     9.933,
+     -84.083
+    ]
+   ]
+  },
+  "croatia": {
+   "zone": "Europe/Zagreb",
+   "zones": [
+    [
+     "Europe/Zagreb",
+     45.8,
+     15.967
+    ]
+   ]
+  },
+  "cuba": {
+   "zone": "America/Havana",
+   "zones": [
+    [
+     "America/Havana",
+     23.133,
+     -82.367
+    ]
+   ]
+  },
+  "curacao": {
+   "zone": "America/Curacao",
+   "zones": [
+    [
+     "America/Curacao",
+     12.183,
+     -69.0
+    ]
+   ]
+  },
+  "cyprus": {
+   "zone": "Asia/Nicosia",
+   "zones": [
+    [
+     "Asia/Nicosia",
+     35.167,
+     33.367
+    ],
+    [
+     "Asia/Famagusta",
+     35.117,
+     33.95
+    ]
+   ]
+  },
+  "czech-republic": {
+   "zone": "Europe/Prague",
+   "zones": [
+    [
+     "Europe/Prague",
+     50.083,
+     14.433
+    ]
+   ]
+  },
+  "democratic-republic-of-the-congo": {
+   "zone": "Africa/Kinshasa",
+   "zones": [
+    [
+     "Africa/Kinshasa",
+     -4.3,
+     15.3
+    ],
+    [
+     "Africa/Lubumbashi",
+     -11.667,
+     27.467
+    ]
+   ]
+  },
+  "denmark": {
+   "zone": "Europe/Copenhagen",
+   "zones": [
+    [
+     "Europe/Copenhagen",
+     55.667,
+     12.583
+    ]
+   ]
+  },
+  "dhekelia-cantonment": {
+   "zone": "Asia/Famagusta",
+   "zones": [
+    [
+     "Asia/Famagusta",
+     35.117,
+     33.95
+    ]
+   ]
+  },
+  "djibouti": {
+   "zone": "Africa/Djibouti",
+   "zones": [
+    [
+     "Africa/Djibouti",
+     11.6,
+     43.15
+    ]
+   ]
+  },
+  "dominica": {
+   "zone": "America/Dominica",
+   "zones": [
+    [
+     "America/Dominica",
+     15.3,
+     -61.4
+    ]
+   ]
+  },
+  "dominican-republic": {
+   "zone": "America/Santo_Domingo",
+   "zones": [
+    [
+     "America/Santo_Domingo",
+     18.467,
+     -69.9
+    ]
+   ]
+  },
+  "east-timor": {
+   "zone": "Asia/Dili",
+   "zones": [
+    [
+     "Asia/Dili",
+     -8.55,
+     125.583
+    ]
+   ]
+  },
+  "ecuador": {
+   "zone": "America/Guayaquil",
+   "zones": [
+    [
+     "America/Guayaquil",
+     -2.167,
+     -79.833
+    ],
+    [
+     "Pacific/Galapagos",
+     -0.9,
+     -89.6
+    ]
+   ]
+  },
+  "egypt": {
+   "zone": "Africa/Cairo",
+   "zones": [
+    [
+     "Africa/Cairo",
+     30.05,
+     31.25
+    ]
+   ]
+  },
+  "el-salvador": {
+   "zone": "America/El_Salvador",
+   "zones": [
+    [
+     "America/El_Salvador",
+     13.7,
+     -89.2
+    ]
+   ]
+  },
+  "equatorial-guinea": {
+   "zone": "Africa/Malabo",
+   "zones": [
+    [
+     "Africa/Malabo",
+     3.75,
+     8.783
+    ]
+   ]
+  },
+  "eritrea": {
+   "zone": "Africa/Asmara",
+   "zones": [
+    [
+     "Africa/Asmara",
+     15.333,
+     38.883
+    ]
+   ]
+  },
+  "estonia": {
+   "zone": "Europe/Tallinn",
+   "zones": [
+    [
+     "Europe/Tallinn",
+     59.417,
+     24.75
+    ]
+   ]
+  },
+  "eswatini": {
+   "zone": "Africa/Mbabane",
+   "zones": [
+    [
+     "Africa/Mbabane",
+     -26.3,
+     31.1
+    ]
+   ]
+  },
+  "ethiopia": {
+   "zone": "Africa/Addis_Ababa",
+   "zones": [
+    [
+     "Africa/Addis_Ababa",
+     9.033,
+     38.7
+    ]
+   ]
+  },
+  "falkland-islands": {
+   "zone": "Atlantic/Stanley",
+   "zones": [
+    [
+     "Atlantic/Stanley",
+     -51.7,
+     -57.85
+    ]
+   ]
+  },
+  "faroe-islands": {
+   "zone": "Atlantic/Faroe",
+   "zones": [
+    [
+     "Atlantic/Faroe",
+     62.017,
+     -6.767
+    ]
+   ]
+  },
+  "federated-states-of-micronesia": {
+   "zone": "Pacific/Pohnpei",
+   "zones": [
+    [
+     "Pacific/Chuuk",
+     7.417,
+     151.783
+    ],
+    [
+     "Pacific/Pohnpei",
+     6.967,
+     158.217
+    ],
+    [
+     "Pacific/Kosrae",
+     5.317,
+     162.983
+    ]
+   ]
+  },
+  "fiji": {
+   "zone": "Pacific/Fiji",
+   "zones": [
+    [
+     "Pacific/Fiji",
+     -18.133,
+     178.417
+    ]
+   ]
+  },
+  "finland": {
+   "zone": "Europe/Helsinki",
+   "zones": [
+    [
+     "Europe/Helsinki",
+     60.167,
+     24.967
+    ]
+   ]
+  },
+  "france": {
+   "zone": "Europe/Paris",
+   "zones": [
+    [
+     "Europe/Paris",
+     48.867,
+     2.333
+    ]
+   ]
+  },
+  "french-polynesia": {
+   "zone": "Pacific/Tahiti",
+   "zones": [
+    [
+     "Pacific/Tahiti",
+     -17.533,
+     -149.567
+    ],
+    [
+     "Pacific/Marquesas",
+     -9.0,
+     -139.5
+    ],
+    [
+     "Pacific/Gambier",
+     -23.133,
+     -134.95
+    ]
+   ]
+  },
+  "french-southern-and-antarctic-lands": {
+   "zone": "Indian/Kerguelen",
+   "zones": [
+    [
+     "Indian/Kerguelen",
+     -49.353,
+     70.218
+    ]
+   ]
+  },
+  "gabon": {
+   "zone": "Africa/Libreville",
+   "zones": [
+    [
+     "Africa/Libreville",
+     0.383,
+     9.45
+    ]
+   ]
+  },
+  "georgia": {
+   "zone": "Asia/Tbilisi",
+   "zones": [
+    [
+     "Asia/Tbilisi",
+     41.717,
+     44.817
+    ]
+   ]
+  },
+  "germany": {
+   "zone": "Europe/Berlin",
+   "zones": [
+    [
+     "Europe/Berlin",
+     52.5,
+     13.367
+    ],
+    [
+     "Europe/Busingen",
+     47.7,
+     8.683
+    ]
+   ]
+  },
+  "ghana": {
+   "zone": "Africa/Accra",
+   "zones": [
+    [
+     "Africa/Accra",
+     5.55,
+     -0.217
+    ]
+   ]
+  },
+  "gibraltar": {
+   "zone": "Europe/Gibraltar",
+   "zones": [
+    [
+     "Europe/Gibraltar",
+     36.133,
+     -5.35
+    ]
+   ]
+  },
+  "greece": {
+   "zone": "Europe/Athens",
+   "zones": [
+    [
+     "Europe/Athens",
+     37.967,
+     23.717
+    ]
+   ]
+  },
+  "greenland": {
+   "zone": "America/Nuuk",
+   "zones": [
+    [
+     "America/Nuuk",
+     64.183,
+     -51.733
+    ],
+    [
+     "America/Danmarkshavn",
+     76.767,
+     -18.667
+    ],
+    [
+     "America/Scoresbysund",
+     70.483,
+     -21.967
+    ],
+    [
+     "America/Thule",
+     76.567,
+     -68.783
+    ]
+   ]
+  },
+  "grenada": {
+   "zone": "America/Grenada",
+   "zones": [
+    [
+     "America/Grenada",
+     12.05,
+     -61.75
+    ]
+   ]
+  },
+  "guam": {
+   "zone": "Pacific/Guam",
+   "zones": [
+    [
+     "Pacific/Guam",
+     13.467,
+     144.75
+    ]
+   ]
+  },
+  "guantanamo-bay-naval-base": {
+   "zone": "America/Jamaica",
+   "zones": [
+    [
+     "America/Jamaica",
+     17.968,
+     -76.793
+    ]
+   ]
+  },
+  "guatemala": {
+   "zone": "America/Guatemala",
+   "zones": [
+    [
+     "America/Guatemala",
+     14.633,
+     -90.517
+    ]
+   ]
+  },
+  "guernsey": {
+   "zone": "Europe/Guernsey",
+   "zones": [
+    [
+     "Europe/Guernsey",
+     49.455,
+     -2.536
+    ]
+   ]
+  },
+  "guinea": {
+   "zone": "Africa/Conakry",
+   "zones": [
+    [
+     "Africa/Conakry",
+     9.517,
+     -13.717
+    ]
+   ]
+  },
+  "guinea-bissau": {
+   "zone": "Africa/Bissau",
+   "zones": [
+    [
+     "Africa/Bissau",
+     11.85,
+     -15.583
+    ]
+   ]
+  },
+  "guyana": {
+   "zone": "America/Guyana",
+   "zones": [
+    [
+     "America/Guyana",
+     6.8,
+     -58.167
+    ]
+   ]
+  },
+  "haiti": {
+   "zone": "America/Port-au-Prince",
+   "zones": [
+    [
+     "America/Port-au-Prince",
+     18.533,
+     -72.333
+    ]
+   ]
+  },
+  "heard-island-and-mcdonald-islands": {
+   "zone": "Indian/Kerguelen",
+   "zones": [
+    [
+     "Indian/Kerguelen",
+     -49.353,
+     70.218
+    ]
+   ]
+  },
+  "honduras": {
+   "zone": "America/Tegucigalpa",
+   "zones": [
+    [
+     "America/Tegucigalpa",
+     14.1,
+     -87.217
+    ]
+   ]
+  },
+  "hong-kong": {
+   "zone": "Asia/Hong_Kong",
+   "zones": [
+    [
+     "Asia/Hong_Kong",
+     22.283,
+     114.15
+    ]
+   ]
+  },
+  "hungary": {
+   "zone": "Europe/Budapest",
+   "zones": [
+    [
+     "Europe/Budapest",
+     47.5,
+     19.083
+    ]
+   ]
+  },
+  "iceland": {
+   "zone": "Atlantic/Reykjavik",
+   "zones": [
+    [
+     "Atlantic/Reykjavik",
+     64.15,
+     -21.85
+    ]
+   ]
+  },
+  "india": {
+   "zone": "Asia/Kolkata",
+   "zones": [
+    [
+     "Asia/Kolkata",
+     22.533,
+     88.367
+    ]
+   ]
+  },
+  "indonesia": {
+   "zone": "Asia/Jakarta",
+   "zones": [
+    [
+     "Asia/Jakarta",
+     -6.167,
+     106.8
+    ],
+    [
+     "Asia/Pontianak",
+     -0.033,
+     109.333
+    ],
+    [
+     "Asia/Makassar",
+     -5.117,
+     119.4
+    ],
+    [
+     "Asia/Jayapura",
+     -2.533,
+     140.7
+    ]
+   ]
+  },
+  "iran": {
+   "zone": "Asia/Tehran",
+   "zones": [
+    [
+     "Asia/Tehran",
+     35.667,
+     51.433
+    ]
+   ]
+  },
+  "iraq": {
+   "zone": "Asia/Baghdad",
+   "zones": [
+    [
+     "Asia/Baghdad",
+     33.35,
+     44.417
+    ]
+   ]
+  },
+  "ireland": {
+   "zone": "Europe/Dublin",
+   "zones": [
+    [
+     "Europe/Dublin",
+     53.333,
+     -6.25
+    ]
+   ]
+  },
+  "isle-of-man": {
+   "zone": "Europe/Isle_of_Man",
+   "zones": [
+    [
+     "Europe/Isle_of_Man",
+     54.15,
+     -4.467
+    ]
+   ]
+  },
+  "israel": {
+   "zone": "Asia/Jerusalem",
+   "zones": [
+    [
+     "Asia/Jerusalem",
+     31.781,
+     35.224
+    ]
+   ]
+  },
+  "italy": {
+   "zone": "Europe/Rome",
+   "zones": [
+    [
+     "Europe/Rome",
+     41.9,
+     12.483
+    ]
+   ]
+  },
+  "ivory-coast": {
+   "zone": "Africa/Abidjan",
+   "zones": [
+    [
+     "Africa/Abidjan",
+     5.317,
+     -4.033
+    ]
+   ]
+  },
+  "jamaica": {
+   "zone": "America/Jamaica",
+   "zones": [
+    [
+     "America/Jamaica",
+     17.968,
+     -76.793
+    ]
+   ]
+  },
+  "japan": {
+   "zone": "Asia/Tokyo",
+   "zones": [
+    [
+     "Asia/Tokyo",
+     35.654,
+     139.745
+    ]
+   ]
+  },
+  "jersey": {
+   "zone": "Europe/Jersey",
+   "zones": [
+    [
+     "Europe/Jersey",
+     49.184,
+     -2.107
+    ]
+   ]
+  },
+  "jordan": {
+   "zone": "Asia/Amman",
+   "zones": [
+    [
+     "Asia/Amman",
+     31.95,
+     35.933
+    ]
+   ]
+  },
+  "kazakhstan": {
+   "zone": "Asia/Qostanay",
+   "zones": [
+    [
+     "Asia/Almaty",
+     43.25,
+     76.95
+    ],
+    [
+     "Asia/Qyzylorda",
+     44.8,
+     65.467
+    ],
+    [
+     "Asia/Qostanay",
+     53.2,
+     63.617
+    ],
+    [
+     "Asia/Aqtobe",
+     50.283,
+     57.167
+    ],
+    [
+     "Asia/Aqtau",
+     44.517,
+     50.267
+    ],
+    [
+     "Asia/Atyrau",
+     47.117,
+     51.933
+    ],
+    [
+     "Asia/Oral",
+     51.217,
+     51.35
+    ]
+   ]
+  },
+  "kenya": {
+   "zone": "Africa/Nairobi",
+   "zones": [
+    [
+     "Africa/Nairobi",
+     -1.283,
+     36.817
+    ]
+   ]
+  },
+  "kiribati": {
+   "zone": "Pacific/Tarawa",
+   "zones": [
+    [
+     "Pacific/Tarawa",
+     1.417,
+     173.0
+    ],
+    [
+     "Pacific/Kanton",
+     -2.783,
+     -171.717
+    ],
+    [
+     "Pacific/Kiritimati",
+     1.867,
+     -157.333
+    ]
+   ]
+  },
+  "kosovo": {
+   "zone": "Europe/Skopje",
+   "zones": [
+    [
+     "Europe/Skopje",
+     41.983,
+     21.433
+    ]
+   ]
+  },
+  "kuwait": {
+   "zone": "Asia/Kuwait",
+   "zones": [
+    [
+     "Asia/Kuwait",
+     29.333,
+     47.983
+    ]
+   ]
+  },
+  "kyrgyzstan": {
+   "zone": "Asia/Bishkek",
+   "zones": [
+    [
+     "Asia/Bishkek",
+     42.9,
+     74.6
+    ]
+   ]
+  },
+  "laos": {
+   "zone": "Asia/Vientiane",
+   "zones": [
+    [
+     "Asia/Vientiane",
+     17.967,
+     102.6
+    ]
+   ]
+  },
+  "latvia": {
+   "zone": "Europe/Riga",
+   "zones": [
+    [
+     "Europe/Riga",
+     56.95,
+     24.1
+    ]
+   ]
+  },
+  "lebanon": {
+   "zone": "Asia/Beirut",
+   "zones": [
+    [
+     "Asia/Beirut",
+     33.883,
+     35.5
+    ]
+   ]
+  },
+  "lesotho": {
+   "zone": "Africa/Maseru",
+   "zones": [
+    [
+     "Africa/Maseru",
+     -29.467,
+     27.5
+    ]
+   ]
+  },
+  "liberia": {
+   "zone": "Africa/Monrovia",
+   "zones": [
+    [
+     "Africa/Monrovia",
+     6.3,
+     -10.783
+    ]
+   ]
+  },
+  "libya": {
+   "zone": "Africa/Tripoli",
+   "zones": [
+    [
+     "Africa/Tripoli",
+     32.9,
+     13.183
+    ]
+   ]
+  },
+  "liechtenstein": {
+   "zone": "Europe/Vaduz",
+   "zones": [
+    [
+     "Europe/Vaduz",
+     47.15,
+     9.517
+    ]
+   ]
+  },
+  "lithuania": {
+   "zone": "Europe/Vilnius",
+   "zones": [
+    [
+     "Europe/Vilnius",
+     54.683,
+     25.317
+    ]
+   ]
+  },
+  "luxembourg": {
+   "zone": "Europe/Luxembourg",
+   "zones": [
+    [
+     "Europe/Luxembourg",
+     49.6,
+     6.15
+    ]
+   ]
+  },
+  "macau": {
+   "zone": "Asia/Macau",
+   "zones": [
+    [
+     "Asia/Macau",
+     22.197,
+     113.542
+    ]
+   ]
+  },
+  "madagascar": {
+   "zone": "Indian/Antananarivo",
+   "zones": [
+    [
+     "Indian/Antananarivo",
+     -18.917,
+     47.517
+    ]
+   ]
+  },
+  "malawi": {
+   "zone": "Africa/Blantyre",
+   "zones": [
+    [
+     "Africa/Blantyre",
+     -15.783,
+     35.0
+    ]
+   ]
+  },
+  "malaysia": {
+   "zone": "Asia/Kuala_Lumpur",
+   "zones": [
+    [
+     "Asia/Kuala_Lumpur",
+     3.167,
+     101.7
+    ],
+    [
+     "Asia/Kuching",
+     1.55,
+     110.333
+    ]
+   ]
+  },
+  "maldives": {
+   "zone": "Indian/Maldives",
+   "zones": [
+    [
+     "Indian/Maldives",
+     4.167,
+     73.5
+    ]
+   ]
+  },
+  "mali": {
+   "zone": "Africa/Bamako",
+   "zones": [
+    [
+     "Africa/Bamako",
+     12.65,
+     -8.0
+    ]
+   ]
+  },
+  "malta": {
+   "zone": "Europe/Malta",
+   "zones": [
+    [
+     "Europe/Malta",
+     35.9,
+     14.517
+    ]
+   ]
+  },
+  "marshall-islands": {
+   "zone": "Pacific/Majuro",
+   "zones": [
+    [
+     "Pacific/Majuro",
+     7.15,
+     171.2
+    ],
+    [
+     "Pacific/Kwajalein",
+     9.083,
+     167.333
+    ]
+   ]
+  },
+  "mauritania": {
+   "zone": "Africa/Nouakchott",
+   "zones": [
+    [
+     "Africa/Nouakchott",
+     18.1,
+     -15.95
+    ]
+   ]
+  },
+  "mauritius": {
+   "zone": "Indian/Mauritius",
+   "zones": [
+    [
+     "Indian/Mauritius",
+     -20.167,
+     57.5
+    ]
+   ]
+  },
+  "mexico": {
+   "zone": "America/Mexico_City",
+   "zones": [
+    [
+     "America/Mexico_City",
+     19.4,
+     -99.15
+    ],
+    [
+     "America/Cancun",
+     21.083,
+     -86.767
+    ],
+    [
+     "America/Merida",
+     20.967,
+     -89.617
+    ],
+    [
+     "America/Monterrey",
+     25.667,
+     -100.317
+    ],
+    [
+     "America/Matamoros",
+     25.833,
+     -97.5
+    ],
+    [
+     "America/Chihuahua",
+     28.633,
+     -106.083
+    ],
+    [
+     "America/Ciudad_Juarez",
+     31.733,
+     -106.483
+    ],
+    [
+     "America/Ojinaga",
+     29.567,
+     -104.417
+    ],
+    [
+     "America/Mazatlan",
+     23.217,
+     -106.417
+    ],
+    [
+     "America/Bahia_Banderas",
+     20.8,
+     -105.25
+    ],
+    [
+     "America/Hermosillo",
+     29.067,
+     -110.967
+    ],
+    [
+     "America/Tijuana",
+     32.533,
+     -117.017
+    ]
+   ]
+  },
+  "moldova": {
+   "zone": "Europe/Chisinau",
+   "zones": [
+    [
+     "Europe/Chisinau",
+     47.0,
+     28.833
+    ]
+   ]
+  },
+  "monaco": {
+   "zone": "Europe/Monaco",
+   "zones": [
+    [
+     "Europe/Monaco",
+     43.7,
+     7.383
+    ]
+   ]
+  },
+  "mongolia": {
+   "zone": "Asia/Ulaanbaatar",
+   "zones": [
+    [
+     "Asia/Ulaanbaatar",
+     47.917,
+     106.883
+    ],
+    [
+     "Asia/Hovd",
+     48.017,
+     91.65
+    ]
+   ]
+  },
+  "montenegro": {
+   "zone": "Europe/Podgorica",
+   "zones": [
+    [
+     "Europe/Podgorica",
+     42.433,
+     19.267
+    ]
+   ]
+  },
+  "montserrat": {
+   "zone": "America/Montserrat",
+   "zones": [
+    [
+     "America/Montserrat",
+     16.717,
+     -62.217
+    ]
+   ]
+  },
+  "morocco": {
+   "zone": "Africa/Casablanca",
+   "zones": [
+    [
+     "Africa/Casablanca",
+     33.65,
+     -7.583
+    ]
+   ]
+  },
+  "mozambique": {
+   "zone": "Africa/Maputo",
+   "zones": [
+    [
+     "Africa/Maputo",
+     -25.967,
+     32.583
+    ]
+   ]
+  },
+  "myanmar": {
+   "zone": "Asia/Yangon",
+   "zones": [
+    [
+     "Asia/Yangon",
+     16.783,
+     96.167
+    ]
+   ]
+  },
+  "namibia": {
+   "zone": "Africa/Windhoek",
+   "zones": [
+    [
+     "Africa/Windhoek",
+     -22.567,
+     17.1
+    ]
+   ]
+  },
+  "nauru": {
+   "zone": "Pacific/Nauru",
+   "zones": [
+    [
+     "Pacific/Nauru",
+     -0.517,
+     166.917
+    ]
+   ]
+  },
+  "nepal": {
+   "zone": "Asia/Kathmandu",
+   "zones": [
+    [
+     "Asia/Kathmandu",
+     27.717,
+     85.317
+    ]
+   ]
+  },
+  "netherlands": {
+   "zone": "Europe/Amsterdam",
+   "zones": [
+    [
+     "Europe/Amsterdam",
+     52.367,
+     4.9
+    ]
+   ]
+  },
+  "new-caledonia": {
+   "zone": "Pacific/Noumea",
+   "zones": [
+    [
+     "Pacific/Noumea",
+     -22.267,
+     166.45
+    ]
+   ]
+  },
+  "new-zealand": {
+   "zone": "Pacific/Auckland",
+   "zones": [
+    [
+     "Pacific/Auckland",
+     -36.867,
+     174.767
+    ],
+    [
+     "Pacific/Chatham",
+     -43.95,
+     -176.55
+    ]
+   ]
+  },
+  "nicaragua": {
+   "zone": "America/Managua",
+   "zones": [
+    [
+     "America/Managua",
+     12.15,
+     -86.283
+    ]
+   ]
+  },
+  "niger": {
+   "zone": "Africa/Niamey",
+   "zones": [
+    [
+     "Africa/Niamey",
+     13.517,
+     2.117
+    ]
+   ]
+  },
+  "nigeria": {
+   "zone": "Africa/Lagos",
+   "zones": [
+    [
+     "Africa/Lagos",
+     6.45,
+     3.4
+    ]
+   ]
+  },
+  "niue": {
+   "zone": "Pacific/Niue",
+   "zones": [
+    [
+     "Pacific/Niue",
+     -19.017,
+     -169.917
+    ]
+   ]
+  },
+  "norfolk-island": {
+   "zone": "Pacific/Norfolk",
+   "zones": [
+    [
+     "Pacific/Norfolk",
+     -29.05,
+     167.967
+    ]
+   ]
+  },
+  "north-korea": {
+   "zone": "Asia/Pyongyang",
+   "zones": [
+    [
+     "Asia/Pyongyang",
+     39.017,
+     125.75
+    ]
+   ]
+  },
+  "north-macedonia": {
+   "zone": "Europe/Skopje",
+   "zones": [
+    [
+     "Europe/Skopje",
+     41.983,
+     21.433
+    ]
+   ]
+  },
+  "northern-mariana-islands": {
+   "zone": "Pacific/Saipan",
+   "zones": [
+    [
+     "Pacific/Saipan",
+     15.2,
+     145.75
+    ]
+   ]
+  },
+  "norway": {
+   "zone": "Europe/Oslo",
+   "zones": [
+    [
+     "Europe/Oslo",
+     59.917,
+     10.75
+    ]
+   ]
+  },
+  "oman": {
+   "zone": "Asia/Muscat",
+   "zones": [
+    [
+     "Asia/Muscat",
+     23.6,
+     58.583
+    ]
+   ]
+  },
+  "pakistan": {
+   "zone": "Asia/Karachi",
+   "zones": [
+    [
+     "Asia/Karachi",
+     24.867,
+     67.05
+    ]
+   ]
+  },
+  "palau": {
+   "zone": "Pacific/Palau",
+   "zones": [
+    [
+     "Pacific/Palau",
+     7.333,
+     134.483
+    ]
+   ]
+  },
+  "palestine": {
+   "zone": "Asia/Hebron",
+   "zones": [
+    [
+     "Asia/Gaza",
+     31.5,
+     34.467
+    ],
+    [
+     "Asia/Hebron",
+     31.533,
+     35.095
+    ]
+   ]
+  },
+  "panama": {
+   "zone": "America/Panama",
+   "zones": [
+    [
+     "America/Panama",
+     8.967,
+     -79.533
+    ]
+   ]
+  },
+  "papua-new-guinea": {
+   "zone": "Pacific/Port_Moresby",
+   "zones": [
+    [
+     "Pacific/Port_Moresby",
+     -9.5,
+     147.167
+    ],
+    [
+     "Pacific/Bougainville",
+     -6.217,
+     155.567
+    ]
+   ]
+  },
+  "paraguay": {
+   "zone": "America/Asuncion",
+   "zones": [
+    [
+     "America/Asuncion",
+     -25.267,
+     -57.667
+    ]
+   ]
+  },
+  "people-s-republic-of-china": {
+   "zone": "Asia/Shanghai",
+   "zones": [
+    [
+     "Asia/Shanghai",
+     31.233,
+     121.467
+    ],
+    [
+     "Asia/Urumqi",
+     43.8,
+     87.583
+    ]
+   ]
+  },
+  "peru": {
+   "zone": "America/Lima",
+   "zones": [
+    [
+     "America/Lima",
+     -12.05,
+     -77.05
+    ]
+   ]
+  },
+  "philippines": {
+   "zone": "Asia/Manila",
+   "zones": [
+    [
+     "Asia/Manila",
+     14.587,
+     120.968
+    ]
+   ]
+  },
+  "pitcairn-islands": {
+   "zone": "Pacific/Pitcairn",
+   "zones": [
+    [
+     "Pacific/Pitcairn",
+     -25.067,
+     -130.083
+    ]
+   ]
+  },
+  "poland": {
+   "zone": "Europe/Warsaw",
+   "zones": [
+    [
+     "Europe/Warsaw",
+     52.25,
+     21.0
+    ]
+   ]
+  },
+  "portugal": {
+   "zone": "Europe/Lisbon",
+   "zones": [
+    [
+     "Europe/Lisbon",
+     38.717,
+     -9.133
+    ],
+    [
+     "Atlantic/Madeira",
+     32.633,
+     -16.9
+    ],
+    [
+     "Atlantic/Azores",
+     37.733,
+     -25.667
+    ]
+   ]
+  },
+  "puerto-rico": {
+   "zone": "America/Puerto_Rico",
+   "zones": [
+    [
+     "America/Puerto_Rico",
+     18.468,
+     -66.106
+    ]
+   ]
+  },
+  "qatar": {
+   "zone": "Asia/Qatar",
+   "zones": [
+    [
+     "Asia/Qatar",
+     25.283,
+     51.533
+    ]
+   ]
+  },
+  "republic-of-the-congo": {
+   "zone": "Africa/Brazzaville",
+   "zones": [
+    [
+     "Africa/Brazzaville",
+     -4.267,
+     15.283
+    ]
+   ]
+  },
+  "romania": {
+   "zone": "Europe/Bucharest",
+   "zones": [
+    [
+     "Europe/Bucharest",
+     44.433,
+     26.1
+    ]
+   ]
+  },
+  "russia": {
+   "zone": "Europe/Moscow",
+   "zones": [
+    [
+     "Europe/Kaliningrad",
+     54.717,
+     20.5
+    ],
+    [
+     "Europe/Moscow",
+     55.756,
+     37.618
+    ],
+    [
+     "Europe/Kirov",
+     58.6,
+     49.65
+    ],
+    [
+     "Europe/Volgograd",
+     48.733,
+     44.417
+    ],
+    [
+     "Europe/Astrakhan",
+     46.35,
+     48.05
+    ],
+    [
+     "Europe/Saratov",
+     51.567,
+     46.033
+    ],
+    [
+     "Europe/Ulyanovsk",
+     54.333,
+     48.4
+    ],
+    [
+     "Europe/Samara",
+     53.2,
+     50.15
+    ],
+    [
+     "Asia/Yekaterinburg",
+     56.85,
+     60.6
+    ],
+    [
+     "Asia/Omsk",
+     55.0,
+     73.4
+    ],
+    [
+     "Asia/Novosibirsk",
+     55.033,
+     82.917
+    ],
+    [
+     "Asia/Barnaul",
+     53.367,
+     83.75
+    ],
+    [
+     "Asia/Tomsk",
+     56.5,
+     84.967
+    ],
+    [
+     "Asia/Novokuznetsk",
+     53.75,
+     87.117
+    ],
+    [
+     "Asia/Krasnoyarsk",
+     56.017,
+     92.833
+    ],
+    [
+     "Asia/Irkutsk",
+     52.267,
+     104.333
+    ],
+    [
+     "Asia/Chita",
+     52.05,
+     113.467
+    ],
+    [
+     "Asia/Yakutsk",
+     62.0,
+     129.667
+    ],
+    [
+     "Asia/Khandyga",
+     62.656,
+     135.554
+    ],
+    [
+     "Asia/Vladivostok",
+     43.167,
+     131.933
+    ],
+    [
+     "Asia/Ust-Nera",
+     64.56,
+     143.227
+    ],
+    [
+     "Asia/Magadan",
+     59.567,
+     150.8
+    ],
+    [
+     "Asia/Sakhalin",
+     46.967,
+     142.7
+    ],
+    [
+     "Asia/Srednekolymsk",
+     67.467,
+     153.717
+    ],
+    [
+     "Asia/Kamchatka",
+     53.017,
+     158.65
+    ],
+    [
+     "Asia/Anadyr",
+     64.75,
+     177.483
+    ]
+   ]
+  },
+  "rwanda": {
+   "zone": "Africa/Kigali",
+   "zones": [
+    [
+     "Africa/Kigali",
+     -1.95,
+     30.067
+    ]
+   ]
+  },
+  "saint-barthelemy": {
+   "zone": "America/St_Barthelemy",
+   "zones": [
+    [
+     "America/St_Barthelemy",
+     17.883,
+     -62.85
+    ]
+   ]
+  },
+  "saint-helena": {
+   "zone": "Atlantic/St_Helena",
+   "zones": [
+    [
+     "Atlantic/St_Helena",
+     -15.917,
+     -5.7
+    ]
+   ]
+  },
+  "saint-kitts-and-nevis": {
+   "zone": "America/St_Kitts",
+   "zones": [
+    [
+     "America/St_Kitts",
+     17.3,
+     -62.717
+    ]
+   ]
+  },
+  "saint-lucia": {
+   "zone": "America/St_Lucia",
+   "zones": [
+    [
+     "America/St_Lucia",
+     14.017,
+     -61.0
+    ]
+   ]
+  },
+  "saint-martin": {
+   "zone": "America/Marigot",
+   "zones": [
+    [
+     "America/Marigot",
+     18.067,
+     -63.083
+    ]
+   ]
+  },
+  "saint-pierre-and-miquelon": {
+   "zone": "America/Miquelon",
+   "zones": [
+    [
+     "America/Miquelon",
+     47.05,
+     -56.333
+    ]
+   ]
+  },
+  "saint-vincent-and-the-grenadines": {
+   "zone": "America/St_Vincent",
+   "zones": [
+    [
+     "America/St_Vincent",
+     13.15,
+     -61.233
+    ]
+   ]
+  },
+  "samoa": {
+   "zone": "Pacific/Apia",
+   "zones": [
+    [
+     "Pacific/Apia",
+     -13.833,
+     -171.733
+    ]
+   ]
+  },
+  "san-marino": {
+   "zone": "Europe/San_Marino",
+   "zones": [
+    [
+     "Europe/San_Marino",
+     43.917,
+     12.467
+    ]
+   ]
+  },
+  "sao-tome-and-principe": {
+   "zone": "Africa/Sao_Tome",
+   "zones": [
+    [
+     "Africa/Sao_Tome",
+     0.333,
+     6.733
+    ]
+   ]
+  },
+  "saudi-arabia": {
+   "zone": "Asia/Riyadh",
+   "zones": [
+    [
+     "Asia/Riyadh",
+     24.633,
+     46.717
+    ]
+   ]
+  },
+  "scarborough-shoal": {
+   "zone": "Asia/Manila",
+   "zones": [
+    [
+     "Asia/Manila",
+     14.587,
+     120.968
+    ]
+   ]
+  },
+  "senegal": {
+   "zone": "Africa/Dakar",
+   "zones": [
+    [
+     "Africa/Dakar",
+     14.667,
+     -17.433
+    ]
+   ]
+  },
+  "serbia": {
+   "zone": "Europe/Belgrade",
+   "zones": [
+    [
+     "Europe/Belgrade",
+     44.833,
+     20.5
+    ]
+   ]
+  },
+  "serranilla-bank": {
+   "zone": "America/Jamaica",
+   "zones": [
+    [
+     "America/Jamaica",
+     17.968,
+     -76.793
+    ]
+   ]
+  },
+  "seychelles": {
+   "zone": "Indian/Mahe",
+   "zones": [
+    [
+     "Indian/Mahe",
+     -4.667,
+     55.467
+    ]
+   ]
+  },
+  "siachen-glacier": {
+   "zone": "Asia/Kabul",
+   "zones": [
+    [
+     "Asia/Kabul",
+     34.517,
+     69.2
+    ]
+   ]
+  },
+  "sierra-leone": {
+   "zone": "Africa/Freetown",
+   "zones": [
+    [
+     "Africa/Freetown",
+     8.5,
+     -13.25
+    ]
+   ]
+  },
+  "singapore": {
+   "zone": "Asia/Singapore",
+   "zones": [
+    [
+     "Asia/Singapore",
+     1.283,
+     103.85
+    ]
+   ]
+  },
+  "sint-maarten": {
+   "zone": "America/Lower_Princes",
+   "zones": [
+    [
+     "America/Lower_Princes",
+     18.051,
+     -63.047
+    ]
+   ]
+  },
+  "slovakia": {
+   "zone": "Europe/Bratislava",
+   "zones": [
+    [
+     "Europe/Bratislava",
+     48.15,
+     17.117
+    ]
+   ]
+  },
+  "slovenia": {
+   "zone": "Europe/Ljubljana",
+   "zones": [
+    [
+     "Europe/Ljubljana",
+     46.05,
+     14.517
+    ]
+   ]
+  },
+  "solomon-islands": {
+   "zone": "Pacific/Guadalcanal",
+   "zones": [
+    [
+     "Pacific/Guadalcanal",
+     -9.533,
+     160.2
+    ]
+   ]
+  },
+  "somalia": {
+   "zone": "Africa/Mogadishu",
+   "zones": [
+    [
+     "Africa/Mogadishu",
+     2.067,
+     45.367
+    ]
+   ]
+  },
+  "somaliland": {
+   "zone": "Africa/Djibouti",
+   "zones": [
+    [
+     "Africa/Djibouti",
+     11.6,
+     43.15
+    ]
+   ]
+  },
+  "south-africa": {
+   "zone": "Africa/Johannesburg",
+   "zones": [
+    [
+     "Africa/Johannesburg",
+     -26.25,
+     28.0
+    ]
+   ]
+  },
+  "south-georgia-and-the-south-sandwich-islands": {
+   "zone": "Atlantic/South_Georgia",
+   "zones": [
+    [
+     "Atlantic/South_Georgia",
+     -54.267,
+     -36.533
+    ]
+   ]
+  },
+  "south-korea": {
+   "zone": "Asia/Seoul",
+   "zones": [
+    [
+     "Asia/Seoul",
+     37.55,
+     126.967
+    ]
+   ]
+  },
+  "south-sudan": {
+   "zone": "Africa/Juba",
+   "zones": [
+    [
+     "Africa/Juba",
+     4.85,
+     31.617
+    ]
+   ]
+  },
+  "southern-patagonian-ice-field": {
+   "zone": "America/Argentina/Rio_Gallegos",
+   "zones": [
+    [
+     "America/Argentina/Rio_Gallegos",
+     -51.633,
+     -69.217
+    ]
+   ]
+  },
+  "spain": {
+   "zone": "Europe/Madrid",
+   "zones": [
+    [
+     "Europe/Madrid",
+     40.4,
+     -3.683
+    ],
+    [
+     "Africa/Ceuta",
+     35.883,
+     -5.317
+    ],
+    [
+     "Atlantic/Canary",
+     28.1,
+     -15.4
+    ]
+   ]
+  },
+  "spratly-islands": {
+   "zone": "Asia/Brunei",
+   "zones": [
+    [
+     "Asia/Brunei",
+     4.933,
+     114.917
+    ]
+   ]
+  },
+  "sri-lanka": {
+   "zone": "Asia/Colombo",
+   "zones": [
+    [
+     "Asia/Colombo",
+     6.933,
+     79.85
+    ]
+   ]
+  },
+  "sudan": {
+   "zone": "Africa/Khartoum",
+   "zones": [
+    [
+     "Africa/Khartoum",
+     15.6,
+     32.533
+    ]
+   ]
+  },
+  "suriname": {
+   "zone": "America/Paramaribo",
+   "zones": [
+    [
+     "America/Paramaribo",
+     5.833,
+     -55.167
+    ]
+   ]
+  },
+  "sweden": {
+   "zone": "Europe/Stockholm",
+   "zones": [
+    [
+     "Europe/Stockholm",
+     59.333,
+     18.05
+    ]
+   ]
+  },
+  "switzerland": {
+   "zone": "Europe/Zurich",
+   "zones": [
+    [
+     "Europe/Zurich",
+     47.383,
+     8.533
+    ]
+   ]
+  },
+  "syria": {
+   "zone": "Asia/Damascus",
+   "zones": [
+    [
+     "Asia/Damascus",
+     33.5,
+     36.3
+    ]
+   ]
+  },
+  "taiwan": {
+   "zone": "Asia/Taipei",
+   "zones": [
+    [
+     "Asia/Taipei",
+     25.05,
+     121.5
+    ]
+   ]
+  },
+  "tajikistan": {
+   "zone": "Asia/Dushanbe",
+   "zones": [
+    [
+     "Asia/Dushanbe",
+     38.583,
+     68.8
+    ]
+   ]
+  },
+  "tanzania": {
+   "zone": "Africa/Dar_es_Salaam",
+   "zones": [
+    [
+     "Africa/Dar_es_Salaam",
+     -6.8,
+     39.283
+    ]
+   ]
+  },
+  "thailand": {
+   "zone": "Asia/Bangkok",
+   "zones": [
+    [
+     "Asia/Bangkok",
+     13.75,
+     100.517
+    ]
+   ]
+  },
+  "the-bahamas": {
+   "zone": "America/Nassau",
+   "zones": [
+    [
+     "America/Nassau",
+     25.083,
+     -77.35
+    ]
+   ]
+  },
+  "the-gambia": {
+   "zone": "Africa/Banjul",
+   "zones": [
+    [
+     "Africa/Banjul",
+     13.467,
+     -16.65
+    ]
+   ]
+  },
+  "togo": {
+   "zone": "Africa/Lome",
+   "zones": [
+    [
+     "Africa/Lome",
+     6.133,
+     1.217
+    ]
+   ]
+  },
+  "tonga": {
+   "zone": "Pacific/Tongatapu",
+   "zones": [
+    [
+     "Pacific/Tongatapu",
+     -21.133,
+     -175.2
+    ]
+   ]
+  },
+  "trinidad-and-tobago": {
+   "zone": "America/Port_of_Spain",
+   "zones": [
+    [
+     "America/Port_of_Spain",
+     10.65,
+     -61.517
+    ]
+   ]
+  },
+  "tunisia": {
+   "zone": "Africa/Tunis",
+   "zones": [
+    [
+     "Africa/Tunis",
+     36.8,
+     10.183
+    ]
+   ]
+  },
+  "turkey": {
+   "zone": "Europe/Istanbul",
+   "zones": [
+    [
+     "Europe/Istanbul",
+     41.017,
+     28.967
+    ]
+   ]
+  },
+  "turkish-republic-of-northern-cyprus": {
+   "zone": "Asia/Famagusta",
+   "zones": [
+    [
+     "Asia/Famagusta",
+     35.117,
+     33.95
+    ]
+   ]
+  },
+  "turkmenistan": {
+   "zone": "Asia/Ashgabat",
+   "zones": [
+    [
+     "Asia/Ashgabat",
+     37.95,
+     58.383
+    ]
+   ]
+  },
+  "turks-and-caicos-islands": {
+   "zone": "America/Grand_Turk",
+   "zones": [
+    [
+     "America/Grand_Turk",
+     21.467,
+     -71.133
+    ]
+   ]
+  },
+  "tuvalu": {
+   "zone": "Pacific/Funafuti",
+   "zones": [
+    [
+     "Pacific/Funafuti",
+     -8.517,
+     179.217
+    ]
+   ]
+  },
+  "uganda": {
+   "zone": "Africa/Kampala",
+   "zones": [
+    [
+     "Africa/Kampala",
+     0.317,
+     32.417
+    ]
+   ]
+  },
+  "ukraine": {
+   "zone": "Europe/Kyiv",
+   "zones": [
+    [
+     "Europe/Simferopol",
+     44.95,
+     34.1
+    ],
+    [
+     "Europe/Kyiv",
+     50.433,
+     30.517
+    ]
+   ]
+  },
+  "united-arab-emirates": {
+   "zone": "Asia/Dubai",
+   "zones": [
+    [
+     "Asia/Dubai",
+     25.3,
+     55.3
+    ]
+   ]
+  },
+  "united-kingdom": {
+   "zone": "Europe/London",
+   "zones": [
+    [
+     "Europe/London",
+     51.508,
+     -0.125
+    ]
+   ]
+  },
+  "united-nations-buffer-zone-in-cyprus": {
+   "zone": "Asia/Nicosia",
+   "zones": [
+    [
+     "Asia/Nicosia",
+     35.167,
+     33.367
+    ]
+   ]
+  },
+  "united-states-minor-outlying-islands": {
+   "zone": "Pacific/Midway",
+   "zones": [
+    [
+     "Pacific/Midway",
+     28.217,
+     -177.367
+    ],
+    [
+     "Pacific/Wake",
+     19.283,
+     166.617
+    ]
+   ]
+  },
+  "united-states-of-america": {
+   "zone": "America/New_York",
+   "zones": [
+    [
+     "America/New_York",
+     40.714,
+     -74.006
+    ],
+    [
+     "America/Detroit",
+     42.331,
+     -83.046
+    ],
+    [
+     "America/Kentucky/Louisville",
+     38.254,
+     -85.759
+    ],
+    [
+     "America/Kentucky/Monticello",
+     36.83,
+     -84.849
+    ],
+    [
+     "America/Indiana/Indianapolis",
+     39.768,
+     -86.158
+    ],
+    [
+     "America/Indiana/Vincennes",
+     38.677,
+     -87.529
+    ],
+    [
+     "America/Indiana/Winamac",
+     41.051,
+     -86.603
+    ],
+    [
+     "America/Indiana/Marengo",
+     38.376,
+     -86.345
+    ],
+    [
+     "America/Indiana/Petersburg",
+     38.492,
+     -87.279
+    ],
+    [
+     "America/Indiana/Vevay",
+     38.748,
+     -85.067
+    ],
+    [
+     "America/Chicago",
+     41.85,
+     -87.65
+    ],
+    [
+     "America/Indiana/Tell_City",
+     37.953,
+     -86.761
+    ],
+    [
+     "America/Indiana/Knox",
+     41.296,
+     -86.625
+    ],
+    [
+     "America/Menominee",
+     45.108,
+     -87.614
+    ],
+    [
+     "America/North_Dakota/Center",
+     47.116,
+     -101.299
+    ],
+    [
+     "America/North_Dakota/New_Salem",
+     46.845,
+     -101.411
+    ],
+    [
+     "America/North_Dakota/Beulah",
+     47.264,
+     -101.778
+    ],
+    [
+     "America/Denver",
+     39.739,
+     -104.984
+    ],
+    [
+     "America/Boise",
+     43.614,
+     -116.203
+    ],
+    [
+     "America/Phoenix",
+     33.448,
+     -112.073
+    ],
+    [
+     "America/Los_Angeles",
+     34.052,
+     -118.243
+    ],
+    [
+     "America/Anchorage",
+     61.218,
+     -149.9
+    ],
+    [
+     "America/Juneau",
+     58.302,
+     -134.42
+    ],
+    [
+     "America/Sitka",
+     57.176,
+     -135.302
+    ],
+    [
+     "America/Metlakatla",
+     55.127,
+     -131.576
+    ],
+    [
+     "America/Yakutat",
+     59.547,
+     -139.727
+    ],
+    [
+     "America/Nome",
+     64.501,
+     -165.406
+    ],
+    [
+     "America/Adak",
+     51.88,
+     -176.658
+    ],
+    [
+     "Pacific/Honolulu",
+     21.307,
+     -157.858
+    ]
+   ]
+  },
+  "united-states-virgin-islands": {
+   "zone": "America/St_Thomas",
+   "zones": [
+    [
+     "America/St_Thomas",
+     18.35,
+     -64.933
+    ]
+   ]
+  },
+  "uruguay": {
+   "zone": "America/Montevideo",
+   "zones": [
+    [
+     "America/Montevideo",
+     -34.909,
+     -56.213
+    ]
+   ]
+  },
+  "uzbekistan": {
+   "zone": "Asia/Tashkent",
+   "zones": [
+    [
+     "Asia/Samarkand",
+     39.667,
+     66.8
+    ],
+    [
+     "Asia/Tashkent",
+     41.333,
+     69.3
+    ]
+   ]
+  },
+  "vanuatu": {
+   "zone": "Pacific/Efate",
+   "zones": [
+    [
+     "Pacific/Efate",
+     -17.667,
+     168.417
+    ]
+   ]
+  },
+  "vatican-city": {
+   "zone": "Europe/Vatican",
+   "zones": [
+    [
+     "Europe/Vatican",
+     41.902,
+     12.453
+    ]
+   ]
+  },
+  "venezuela": {
+   "zone": "America/Caracas",
+   "zones": [
+    [
+     "America/Caracas",
+     10.5,
+     -66.933
+    ]
+   ]
+  },
+  "vietnam": {
+   "zone": "Asia/Ho_Chi_Minh",
+   "zones": [
+    [
+     "Asia/Ho_Chi_Minh",
+     10.75,
+     106.667
+    ]
+   ]
+  },
+  "wallis-and-futuna": {
+   "zone": "Pacific/Wallis",
+   "zones": [
+    [
+     "Pacific/Wallis",
+     -13.3,
+     -176.167
+    ]
+   ]
+  },
+  "western-sahara": {
+   "zone": "Africa/El_Aaiun",
+   "zones": [
+    [
+     "Africa/El_Aaiun",
+     27.15,
+     -13.2
+    ]
+   ]
+  },
+  "yemen": {
+   "zone": "Asia/Aden",
+   "zones": [
+    [
+     "Asia/Aden",
+     12.75,
+     45.2
+    ]
+   ]
+  },
+  "zambia": {
+   "zone": "Africa/Lusaka",
+   "zones": [
+    [
+     "Africa/Lusaka",
+     -15.417,
+     28.283
+    ]
+   ]
+  },
+  "zimbabwe": {
+   "zone": "Africa/Harare",
+   "zones": [
+    [
+     "Africa/Harare",
+     -17.833,
+     31.05
+    ]
+   ]
+  }
+ }
+}
