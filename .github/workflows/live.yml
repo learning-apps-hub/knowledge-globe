@@ -1,0 +1,68 @@
+# The public site's live pictures: every hour, the real clouds of the last day
+# and yesterday's sea ice (scripts/build_live.py), kept on the `live` branch.
+#
+# The site itself is NOT rebuilt: Pages keeps serving the last release, and the
+# viewer reads the live pictures from the `live` branch (the address
+# scripts/build_pages.py writes into the page). If this job stops, the site
+# falls back to its one-day clouds on its own.
+#
+# It runs in the public repo only. The private repo keeps it in public-repo/ and
+# scripts/publish_public.sh copies it there with the built site (row 812b).
+# The `live` branch is ONE commit with no parents, replaced on every run, so the
+# repo does not grow by a day of pictures every day. publish_public.sh pushes
+# `main` only and leaves `live` alone.
+
+name: Live clouds and sea ice
+
+on:
+  schedule:
+    - cron: "50 * * * *"   # NOAA publishes each hour's picture about 40 minutes after the hour
+  push:
+    branches: [main]       # a new release: fresh pictures at once
+  workflow_dispatch:
+
+permissions:
+  contents: write          # to push the `live` branch, nothing else
+
+concurrency:
+  group: live-pictures
+  cancel-in-progress: false
+
+jobs:
+  live:
+    if: github.repository == 'learning-apps-hub/knowledge-globe'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the scripts
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803  # v6
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.12"
+      - name: Install the picture tools
+        run: |
+          pip install --only-binary :all: -r scripts/live-requirements.txt
+      - name: Bring back what the last run left
+        run: |
+          mkdir live
+          if git fetch --quiet --depth=1 origin live; then
+            git archive FETCH_HEAD | tar -x -C live
+          fi
+      - name: Fetch the new hour
+        id: build
+        run: |
+          python3 scripts/build_live.py --out live | tee live.log
+          tail -n 1 live.log >> "$GITHUB_OUTPUT"
+      - name: Replace the live branch
+        if: steps.build.outputs.changed == 'yes'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          cd live
+          git init --quiet --initial-branch=live
+          git add --all
+          git -c user.name="knowledge-globe live" -c user.email="actions@users.noreply.github.com" \
+            commit --quiet -m "live: clouds and sea ice, $(date -u +%Y-%m-%dT%H:00Z)"
+          git push --quiet --force \
+            "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" live

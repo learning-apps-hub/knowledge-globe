@@ -1,0 +1,5 @@
+# The build tools scripts/build_live.py needs in the public repo job (.github/workflows/live.yml).
+# Same versions as the server Earth build venv. The app itself stays stdlib-only.
+h5py==3.16.0
+numpy==2.5.4
+pillow==13.0.0
