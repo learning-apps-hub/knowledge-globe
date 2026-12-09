@@ -1,0 +1,47 @@
+{
+  "_about": "Every file in this folder, where it came from and its SHA-256 (security plan T3.3, row 43094e82-f2bd-81d1). tests/conventions_test.py fails if a file here is missing from this list, listed but missing, or its bytes differ. Checked against the npm tarball (sha1 6c0b43e046eaad0f42b163143517a44ae44ed446, as the registry lists it) on 2026-12-09. To update three.js: replace the files, then update version, source and every hash here in the same change.",
+  "files": {
+    "three.module.min.js": {
+      "package": "three",
+      "version": "0.179.1 (r179)",
+      "licence": "MIT (THREE-LICENSE.txt)",
+      "source": "https://registry.npmjs.org/three/-/three-0.179.1.tgz -> package/build/three.module.min.js",
+      "sha256": "06552c54e4071fbc7305117aafe6765d92c5d2a2a83507d4f05b9bf4f3d4d463",
+      "changed": "nothing: byte for byte the published file"
+    },
+    "three.core.min.js": {
+      "package": "three",
+      "version": "0.179.1 (r179)",
+      "licence": "MIT (THREE-LICENSE.txt)",
+      "source": "https://registry.npmjs.org/three/-/three-0.179.1.tgz -> package/build/three.core.min.js",
+      "sha256": "79f2b4f58d3e99a9948a4d3b7f6d5c2daf705bdefe9fb82ebec715623966551c",
+      "changed": "nothing: byte for byte the published file"
+    },
+    "GLTFLoader.js": {
+      "package": "three",
+      "version": "0.179.1 (r179)",
+      "licence": "MIT (THREE-LICENSE.txt)",
+      "source": "https://registry.npmjs.org/three/-/three-0.179.1.tgz -> package/examples/jsm/loaders/GLTFLoader.js",
+      "sha256": "4b8f6f4968a583b44f4cdf22a94636aa65c12a700727b7c10402a8528ed0cc76",
+      "upstream_sha256": "caba6c51cfd8c7d5313bd7705a54b76bc0a7199d9822ecc497c5311eaffe8e5e",
+      "changed": "a 2-line header; import paths point at the files beside it ('three' -> ./three.module.min.js, ../utils/ -> ./)"
+    },
+    "BufferGeometryUtils.js": {
+      "package": "three",
+      "version": "0.179.1 (r179)",
+      "licence": "MIT (THREE-LICENSE.txt)",
+      "source": "https://registry.npmjs.org/three/-/three-0.179.1.tgz -> package/examples/jsm/utils/BufferGeometryUtils.js",
+      "sha256": "7920bc65f6f29b724ba1cfa78e18728003d64397c6a06e5effee68d0d47955b8",
+      "upstream_sha256": "cbcfe1864abedcc0122cb893373918fe14469491717a34ca6efcc38551805765",
+      "changed": "a 2-line header; import path points at the file beside it ('three' -> ./three.module.min.js)"
+    },
+    "THREE-LICENSE.txt": {
+      "package": "three",
+      "version": "0.179.1 (r179)",
+      "licence": "MIT (THREE-LICENSE.txt)",
+      "source": "https://registry.npmjs.org/three/-/three-0.179.1.tgz -> package/LICENSE",
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "changed": "nothing: byte for byte the published file"
+    }
+  }
+}
