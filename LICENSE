@@ -1,0 +1,10 @@
+Knowledge Globe
+Copyright (c) 2026 the owner of Knowledge Globe. All rights reserved.
+
+This repository holds the built, published Knowledge Globe website only. You may use the site in your
+browser at https://learning-apps-hub.github.io/knowledge-globe/ . No licence is granted to copy, change,
+publish or redistribute its code, text or design, in whole or in part, without written permission.
+
+Third-party parts keep their own licences: Three.js (site/static/vendor/, MIT licence, see the notice at
+the top of each file) and the Earth pictures and data (site/earth/manifest.json names each source,
+its credit and its licence).

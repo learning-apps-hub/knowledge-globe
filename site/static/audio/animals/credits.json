@@ -1,0 +1,71 @@
+{
+ "note": "Real recordings only (Owner 27 Nov; dinosaurs silent). Made by scripts/build_animal_sounds.py.",
+ "wapiti": {
+  "clip": "wapiti.mp3",
+  "sha256": "ea55ffbe723f30a9c4aa5d3d0fe80e0f88e4c4ed0260a9a14ca39c3d7cea0082",
+  "seconds": 4.0,
+  "page": "https://commons.wikimedia.org/wiki/File:American_Elk_Bugling.ogg",
+  "what": "An American elk (wapiti, Cervus canadensis) bugling",
+  "by": "Jim Pisarowicz, U.S. National Park Service (Wind Cave)",
+  "licence": "Public domain (PD-USGov-NPS)",
+  "sha1": "0f195ad5b63e97fa5b36f09d9053bd4cb9c5a656",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/8/88/American_Elk_Bugling.ogg",
+  "cut_seconds": [
+   0.6,
+   4.6
+  ],
+  "source_seconds": 5.11
+ },
+ "wolf": {
+  "clip": "wolf.mp3",
+  "sha256": "8de909492b6d32dc832b4c289d0638a33e6b44b85f829fc3d3c3d3520817aad1",
+  "seconds": 4,
+  "page": "https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg",
+  "what": "A grey wolf (Canis lupus) howling",
+  "by": "U.S. Fish and Wildlife Service",
+  "licence": "Public domain (PD-USGov-FWS)",
+  "sha1": "44ce16c609c16ce8ae05b4da61179bf6c9c4ce09",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/8/87/Wolf_howls.ogg",
+  "cut_seconds": [
+   0.0,
+   4.0
+  ],
+  "source_seconds": 28.32
+ },
+ "fox": {
+  "clip": "fox.mp3",
+  "sha256": "4aa43574f25faa9bed9d6cb88ec7240d54209c79601d6790fb7c265cb475edbf",
+  "seconds": 1.4,
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Fox_(Vulpes_vulpes)_(W1CDR0001529_BD12).ogg",
+  "what": "A red fox (Vulpes vulpes) barking, Pinbury Park, Gloucestershire, 9 January 1977",
+  "by": "Aubrey John Williams; The British Library Board",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "edit": "Cut to one bark and loudness-matched; this clip is shared under the same licence.",
+  "sha1": "e1920aa492e017e3ca53fb35098d02311ca4dc53",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/7/79/Red_Fox_%28Vulpes_vulpes%29_%28W1CDR0001529_BD12%29.ogg",
+  "cut_seconds": [
+   2.0,
+   3.4
+  ],
+  "source_seconds": 42.85
+ },
+ "bear": {
+  "clip": "bear.mp3",
+  "sha256": "7599fc5a33f1b4efb406ddc99c25668fd1125ad4fe5f94a7a980498802d54601",
+  "seconds": 2.4,
+  "page": "https://commons.wikimedia.org/wiki/File:Bear_growl.ogg",
+  "what": "A bear cub growling (the species is not recorded)",
+  "by": "Shizhao",
+  "licence": "CC BY 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+  "edit": "Cut to two growls and loudness-matched.",
+  "sha1": "1569e1ccc36d9aa285ec97e410a031f2a86602e3",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Bear_growl.ogg",
+  "cut_seconds": [
+   0.0,
+   2.4
+  ],
+  "source_seconds": 9.93
+ }
+}
