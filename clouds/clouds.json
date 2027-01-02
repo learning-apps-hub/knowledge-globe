@@ -1,0 +1,166 @@
+{
+ "what": "The real clouds of the last day, one picture an hour",
+ "credit": "NOAA/NESDIS, Global Mosaic of Geostationary Satellite Imagery (GOES, Meteosat, Himawari; infrared)",
+ "licence": "Public domain (NOAA)",
+ "hours": [
+  {
+   "at": "2027-01-01T14:00:00Z",
+   "file": "clouds/clouds-2027010114.jpg",
+   "flow": "clouds/flow-2027010114.png",
+   "small": "clouds/clouds-2027010114-1024.jpg"
+  },
+  {
+   "at": "2027-01-01T15:00:00Z",
+   "file": "clouds/clouds-2027010115.jpg",
+   "flow": "clouds/flow-2027010115.png",
+   "small": "clouds/clouds-2027010115-1024.jpg"
+  },
+  {
+   "at": "2027-01-01T16:00:00Z",
+   "file": "clouds/clouds-2027010116.jpg",
+   "flow": "clouds/flow-2027010116.png",
+   "small": "clouds/clouds-2027010116-1024.jpg"
+  },
+  {
+   "at": "2027-01-01T17:00:00Z",
+   "file": "clouds/clouds-2027010117.jpg",
+   "flow": "clouds/flow-2027010117.png",
+   "small": "clouds/clouds-2027010117-1024.jpg"
+  },
+  {
+   "at": "2027-01-01T18:00:00Z",
+   "file": "clouds/clouds-2027010118.jpg",
+   "flow": "clouds/flow-2027010118.png",
+   "small": "clouds/clouds-2027010118-1024.jpg"
+  },
+  {
+   "at": "2027-01-01T19:00:00Z",
+   "file": "clouds/clouds-2027010119.jpg",
+   "flow": "clouds/flow-2027010119.png",
+   "small": "clouds/clouds-2027010119-1024.jpg"
+  },
+  {
+   "at": "2027-01-01T20:00:00Z",
+   "file": "clouds/clouds-2027010120.jpg",
+   "flow": "clouds/flow-2027010120.png",
+   "small": "clouds/clouds-2027010120-1024.jpg"
+  },
+  {
+   "at": "2027-01-01T21:00:00Z",
+   "file": "clouds/clouds-2027010121.jpg",
+   "flow": "clouds/flow-2027010121.png",
+   "small": "clouds/clouds-2027010121-1024.jpg"
+  },
+  {
+   "at": "2027-01-01T22:00:00Z",
+   "file": "clouds/clouds-2027010122.jpg",
+   "flow": "clouds/flow-2027010122.png",
+   "small": "clouds/clouds-2027010122-1024.jpg"
+  },
+  {
+   "at": "2027-01-01T23:00:00Z",
+   "file": "clouds/clouds-2027010123.jpg",
+   "flow": "clouds/flow-2027010123.png",
+   "small": "clouds/clouds-2027010123-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T00:00:00Z",
+   "file": "clouds/clouds-2027010200.jpg",
+   "flow": "clouds/flow-2027010200.png",
+   "small": "clouds/clouds-2027010200-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T01:00:00Z",
+   "file": "clouds/clouds-2027010201.jpg",
+   "flow": "clouds/flow-2027010201.png",
+   "small": "clouds/clouds-2027010201-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T02:00:00Z",
+   "file": "clouds/clouds-2027010202.jpg",
+   "flow": "clouds/flow-2027010202.png",
+   "small": "clouds/clouds-2027010202-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T03:00:00Z",
+   "file": "clouds/clouds-2027010203.jpg",
+   "flow": "clouds/flow-2027010203.png",
+   "small": "clouds/clouds-2027010203-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T04:00:00Z",
+   "file": "clouds/clouds-2027010204.jpg",
+   "flow": "clouds/flow-2027010204.png",
+   "small": "clouds/clouds-2027010204-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T05:00:00Z",
+   "file": "clouds/clouds-2027010205.jpg",
+   "flow": "clouds/flow-2027010205.png",
+   "small": "clouds/clouds-2027010205-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T06:00:00Z",
+   "file": "clouds/clouds-2027010206.jpg",
+   "flow": "clouds/flow-2027010206.png",
+   "small": "clouds/clouds-2027010206-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T07:00:00Z",
+   "file": "clouds/clouds-2027010207.jpg",
+   "flow": "clouds/flow-2027010207.png",
+   "small": "clouds/clouds-2027010207-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T08:00:00Z",
+   "file": "clouds/clouds-2027010208.jpg",
+   "flow": "clouds/flow-2027010208.png",
+   "small": "clouds/clouds-2027010208-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T09:00:00Z",
+   "file": "clouds/clouds-2027010209.jpg",
+   "flow": "clouds/flow-2027010209.png",
+   "small": "clouds/clouds-2027010209-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T10:00:00Z",
+   "file": "clouds/clouds-2027010210.jpg",
+   "flow": "clouds/flow-2027010210.png",
+   "small": "clouds/clouds-2027010210-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T11:00:00Z",
+   "file": "clouds/clouds-2027010211.jpg",
+   "flow": "clouds/flow-2027010211.png",
+   "small": "clouds/clouds-2027010211-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T12:00:00Z",
+   "file": "clouds/clouds-2027010212.jpg",
+   "flow": "clouds/flow-2027010212.png",
+   "small": "clouds/clouds-2027010212-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T13:00:00Z",
+   "file": "clouds/clouds-2027010213.jpg",
+   "flow": "clouds/flow-2027010213.png",
+   "small": "clouds/clouds-2027010213-1024.jpg"
+  },
+  {
+   "at": "2027-01-02T14:00:00Z",
+   "file": "clouds/clouds-2027010214.jpg",
+   "small": "clouds/clouds-2027010214-1024.jpg"
+  }
+ ],
+ "flow": {
+  "width": 512,
+  "height": 256,
+  "scale": 16
+ },
+ "newest": {
+  "at": "2027-01-02T14:00:00Z",
+  "file": "clouds/clouds-2027010214-4096.jpg"
+ },
+ "edge_latitude": 72.5
+}
